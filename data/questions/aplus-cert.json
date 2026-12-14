@@ -10,7 +10,7 @@
     "correctIndex": 0,
     "explanation": "A swollen lithium battery is a fire hazard; power down, stop using it, and replace/dispose of it safely.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -26,7 +26,7 @@
     "correctIndex": 0,
     "explanation": "The digitizer layer senses touch; partial touch loss after impact points to digitizer damage.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -42,7 +42,7 @@
     "correctIndex": 3,
     "explanation": "eSIM devices activate cellular service with a downloaded carrier profile instead of a physical SIM.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -58,7 +58,7 @@
     "correctIndex": 1,
     "explanation": "MDM enforces policy, deploys apps, and can remotely lock or wipe managed devices.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -74,7 +74,7 @@
     "correctIndex": 3,
     "explanation": "Bluetooth pairs phones with car audio and hands-free calling systems.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -90,7 +90,7 @@
     "correctIndex": 3,
     "explanation": "Near-field communication enables short-range tap payments.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -106,7 +106,7 @@
     "correctIndex": 1,
     "explanation": "A USB-C/Thunderbolt dock carries video, data, Ethernet, and power over one cable.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -122,7 +122,7 @@
     "correctIndex": 1,
     "explanation": "Stylus failure with working finger touch points to the stylus itself: battery, pairing, or tip.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -138,7 +138,7 @@
     "correctIndex": 2,
     "explanation": "Lint packed in the port commonly prevents the plug from seating; clean it carefully first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -154,7 +154,7 @@
     "correctIndex": 3,
     "explanation": "Cloud sync keeps contacts, calendars, and mail consistent across signed-in devices.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -170,7 +170,7 @@
     "correctIndex": 2,
     "explanation": "A battery that holds no charge and will not charge has typically reached end of life.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -186,7 +186,7 @@
     "correctIndex": 1,
     "explanation": "Laptop Wi-Fi is usually on a replaceable M.2 wireless card with antenna leads attached.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Mobile Devices",
     "format": "multiple-choice",
     "source": "bank"
@@ -202,7 +202,7 @@
     "correctIndex": 3,
     "explanation": "HTTPS uses TCP port 443; HTTP uses 80.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -218,7 +218,7 @@
     "correctIndex": 3,
     "explanation": "SSH provides encrypted remote shell access on TCP 22; Telnet is cleartext.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -234,7 +234,7 @@
     "correctIndex": 1,
     "explanation": "Remote Desktop Protocol uses TCP/UDP 3389.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -250,7 +250,7 @@
     "correctIndex": 3,
     "explanation": "Name resolution is DNS; successful IP pings show basic connectivity works.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -266,7 +266,7 @@
     "correctIndex": 2,
     "explanation": "An exclusion range is withheld from the DHCP pool, typically for statically addressed devices.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -282,7 +282,7 @@
     "correctIndex": 3,
     "explanation": "A CNAME aliases one hostname to another; MX is for mail, PTR for reverse lookup.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -298,7 +298,7 @@
     "correctIndex": 2,
     "explanation": "A SOHO router routes to the ISP and its LAN switch ports connect wired clients.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -314,7 +314,7 @@
     "correctIndex": 2,
     "explanation": "169.254.x.x is link-local APIPA, assigned when no DHCP server responds.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -330,7 +330,7 @@
     "correctIndex": 1,
     "explanation": "The 6 GHz band (Wi-Fi 6E/7) offers many wide, non-overlapping channels with little legacy interference.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -346,7 +346,7 @@
     "correctIndex": 0,
     "explanation": "Channels 1, 6, and 11 are the non-overlapping 2.4 GHz channels.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -362,7 +362,7 @@
     "correctIndex": 0,
     "explanation": "Cat 6a supports 10GBASE-T to 100 m; Cat 6 reaches about 55 m.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -378,7 +378,7 @@
     "correctIndex": 0,
     "explanation": "A cable tester verifies continuity and pinout end to end.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -394,7 +394,7 @@
     "correctIndex": 1,
     "explanation": "A tone generator/probe traces a cable through a bundle.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -410,7 +410,7 @@
     "correctIndex": 3,
     "explanation": "PoE delivers power and data over the same twisted-pair cable.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -426,7 +426,7 @@
     "correctIndex": 0,
     "explanation": "192.168.0.0/16 is private address space; the others are public.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -442,7 +442,7 @@
     "correctIndex": 1,
     "explanation": "Network address translation maps private LAN addresses to the public WAN address.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -458,7 +458,7 @@
     "correctIndex": 3,
     "explanation": "SMB direct hosting uses TCP 445.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -474,7 +474,7 @@
     "correctIndex": 2,
     "explanation": "IMAP over TLS uses port 993; 143 is plaintext IMAP.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -490,7 +490,7 @@
     "correctIndex": 2,
     "explanation": "Network Time Protocol servers synchronize clocks across the network.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -506,7 +506,7 @@
     "correctIndex": 3,
     "explanation": "VLANs logically segment traffic on shared switching hardware.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -522,7 +522,7 @@
     "correctIndex": 1,
     "explanation": "A VPN creates an encrypted tunnel for remote access.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Networking",
     "format": "multiple-choice",
     "source": "bank"
@@ -538,7 +538,7 @@
     "correctIndex": 3,
     "explanation": "Mini-LED backlights use thousands of small LEDs with local dimming for high contrast.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -554,7 +554,7 @@
     "correctIndex": 3,
     "explanation": "Refresh rate (Hz) determines how often the image updates; higher rates smooth motion.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -570,7 +570,7 @@
     "correctIndex": 1,
     "explanation": "Color gamut describes the range of colors a display can reproduce.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -586,7 +586,7 @@
     "correctIndex": 1,
     "explanation": "USB-C DisplayPort Alt Mode carries native DisplayPort video over the USB-C connector.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -602,7 +602,7 @@
     "correctIndex": 1,
     "explanation": "Current desktops use DDR5 (or late DDR4) DIMMs.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -618,7 +618,7 @@
     "correctIndex": 0,
     "explanation": "Matched sticks in paired slots enable dual-channel memory operation.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -634,7 +634,7 @@
     "correctIndex": 3,
     "explanation": "NVMe SSDs over PCIe are the fastest mainstream storage with no moving parts.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -650,7 +650,7 @@
     "correctIndex": 1,
     "explanation": "RAID 1 mirrors data across two drives.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -666,7 +666,7 @@
     "correctIndex": 2,
     "explanation": "RAID 5 stripes with distributed parity and survives one drive failure.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -682,7 +682,7 @@
     "correctIndex": 2,
     "explanation": "The wattage rating is the maximum DC power the PSU can deliver.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -698,7 +698,7 @@
     "correctIndex": 1,
     "explanation": "Modern motherboards use a 24-pin ATX main power connector.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -714,7 +714,7 @@
     "correctIndex": 3,
     "explanation": "The CPU socket and chipset must support the processor.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -730,7 +730,7 @@
     "correctIndex": 0,
     "explanation": "Mini-ITX (17x17 cm) is smaller than Micro-ATX and ATX.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -746,7 +746,7 @@
     "correctIndex": 2,
     "explanation": "Graphics output and rendering performance come from the GPU.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -762,7 +762,7 @@
     "correctIndex": 3,
     "explanation": "Thermal paste improves heat conduction between the CPU heat spreader and heatsink.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -778,7 +778,7 @@
     "correctIndex": 3,
     "explanation": "Windows 11 requires TPM 2.0 and UEFI firmware with Secure Boot capability.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -794,7 +794,7 @@
     "correctIndex": 0,
     "explanation": "Scan-to-email requires outgoing mail (SMTP) configuration on the MFD.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -810,7 +810,7 @@
     "correctIndex": 1,
     "explanation": "Faded laser output points to low toner or drum wear; inkjets use cartridges/printheads.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -826,7 +826,7 @@
     "correctIndex": 3,
     "explanation": "Impact printers strike through multi-part forms; other types cannot.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -842,7 +842,7 @@
     "correctIndex": 2,
     "explanation": "A fixed address keeps the printer reachable at a consistent location.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -858,7 +858,7 @@
     "correctIndex": 0,
     "explanation": "Thunderbolt/USB-C carries data, DisplayPort video, and USB Power Delivery charging.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -874,7 +874,7 @@
     "correctIndex": 2,
     "explanation": "RAID 10 mirrors pairs and stripes across them, surviving a drive loss per mirror.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware",
     "format": "multiple-choice",
     "source": "bank"
@@ -890,7 +890,7 @@
     "correctIndex": 3,
     "explanation": "Type 1 (bare-metal) hypervisors run directly on hardware.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -906,7 +906,7 @@
     "correctIndex": 3,
     "explanation": "Type 2 hypervisors run as an application on a host OS.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -922,7 +922,7 @@
     "correctIndex": 1,
     "explanation": "Containers share the host kernel and package the app with its dependencies.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -938,7 +938,7 @@
     "correctIndex": 3,
     "explanation": "Infrastructure as a Service provides virtualized compute/storage; the customer manages the OS up.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -954,7 +954,7 @@
     "correctIndex": 0,
     "explanation": "Software as a Service delivers finished applications over the internet.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -970,7 +970,7 @@
     "correctIndex": 1,
     "explanation": "Platform as a Service provides the runtime platform; the customer supplies code/data.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -986,7 +986,7 @@
     "correctIndex": 3,
     "explanation": "Hybrid cloud combines private and public cloud resources.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -1002,7 +1002,7 @@
     "correctIndex": 1,
     "explanation": "Providers commonly meter egress traffic leaving the cloud.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -1018,7 +1018,7 @@
     "correctIndex": 2,
     "explanation": "A snapshot captures VM disk/settings state at a point in time.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -1034,7 +1034,7 @@
     "correctIndex": 2,
     "explanation": "Virtual desktop infrastructure hosts desktops centrally for thin clients.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Virtualization and Cloud Computing",
     "format": "multiple-choice",
     "source": "bank"
@@ -1050,7 +1050,7 @@
     "correctIndex": 1,
     "explanation": "No-display with power often traces to RAM seating or monitor input/cable; check those first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1066,7 +1066,7 @@
     "correctIndex": 1,
     "explanation": "Location-specific drops point to signal strength/interference, not network services.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1082,7 +1082,7 @@
     "correctIndex": 3,
     "explanation": "Clicking indicates mechanical failure; preserve data before the drive dies.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1098,7 +1098,7 @@
     "correctIndex": 3,
     "explanation": "POST beep codes after a RAM change point to seating or compatibility.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1114,7 +1114,7 @@
     "correctIndex": 1,
     "explanation": "A frozen print queue is cleared by restarting the spooler service.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1130,7 +1130,7 @@
     "correctIndex": 1,
     "explanation": "A single-PC failure with a valid IP points to its gateway/DNS configuration.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1146,7 +1146,7 @@
     "correctIndex": 3,
     "explanation": "Dust-clogged cooling causes thermal shutdown under load.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1162,7 +1162,7 @@
     "correctIndex": 2,
     "explanation": "Sudden power-loss reboots under load commonly indicate a failing PSU.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1178,7 +1178,7 @@
     "correctIndex": 1,
     "explanation": "A missing array points to controller/drive failure; check array status first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1194,7 +1194,7 @@
     "correctIndex": 2,
     "explanation": "Audible alarms with an amber drive LED indicate drive/array failure.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1210,7 +1210,7 @@
     "correctIndex": 2,
     "explanation": "Non-native resolution causes scaling distortion; use the panel's native resolution.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1226,7 +1226,7 @@
     "correctIndex": 3,
     "explanation": "Dim projector output typically means the lamp is at end of life.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1242,7 +1242,7 @@
     "correctIndex": 3,
     "explanation": "Heat plus rapid drain at idle suggests a runaway app/process.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1258,7 +1258,7 @@
     "correctIndex": 3,
     "explanation": "Office-wide intermittent connectivity points to the WAN link or gateway device.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1274,7 +1274,7 @@
     "correctIndex": 3,
     "explanation": "Tray-not-recognized errors usually trace to tray seating or guide adjustment.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1290,7 +1290,7 @@
     "correctIndex": 1,
     "explanation": "The CMOS battery maintains clock/settings when power is removed.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1306,7 +1306,7 @@
     "correctIndex": 2,
     "explanation": "Bulging capacitors indicate motherboard failure requiring replacement.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1322,7 +1322,7 @@
     "correctIndex": 3,
     "explanation": "Working external video with a black internal panel points to the panel/backlight.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1338,7 +1338,7 @@
     "correctIndex": 1,
     "explanation": "CRC errors and slow transfers indicate physical cabling problems.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1354,7 +1354,7 @@
     "correctIndex": 2,
     "explanation": "Authentication failures after a change often trace to cached credentials/replication.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1370,7 +1370,7 @@
     "correctIndex": 0,
     "explanation": "App install failure from storage requires freeing space first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1386,7 +1386,7 @@
     "correctIndex": 0,
     "explanation": "Streaking/smearing on laser output points to drum/toner issues.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1402,7 +1402,7 @@
     "correctIndex": 0,
     "explanation": "A move can loosen drive cables; check connections before replacing parts.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1418,7 +1418,7 @@
     "correctIndex": 1,
     "explanation": "Erratic wireless input usually traces to battery or receiver distance/interference.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1434,7 +1434,7 @@
     "correctIndex": 1,
     "explanation": "Burning smell plus instant shutdown indicates PSU/electrical failure; disconnect power first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 1: Hardware and Network Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -1450,7 +1450,7 @@
     "correctIndex": 3,
     "explanation": "Windows 11 requires TPM 2.0 and UEFI Secure Boot capability.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1466,7 +1466,7 @@
     "correctIndex": 2,
     "explanation": "Domain join and Group Policy require Pro or higher editions.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1482,7 +1482,7 @@
     "correctIndex": 3,
     "explanation": "Task Manager shows processes and can end unresponsive apps.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1498,7 +1498,7 @@
     "correctIndex": 2,
     "explanation": "ipconfig /flushdns clears the DNS resolver cache.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1514,7 +1514,7 @@
     "correctIndex": 0,
     "explanation": "ipconfig /all shows adapters, addresses, gateway, and DNS.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1530,7 +1530,7 @@
     "correctIndex": 0,
     "explanation": "chkdsk checks and can repair file system errors.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1546,7 +1546,7 @@
     "correctIndex": 3,
     "explanation": "System File Checker scans and repairs protected system files.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1562,7 +1562,7 @@
     "correctIndex": 1,
     "explanation": "Disk Management initializes, partitions, and formats drives.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1578,7 +1578,7 @@
     "correctIndex": 2,
     "explanation": "Event Viewer logs application and system errors.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1594,7 +1594,7 @@
     "correctIndex": 3,
     "explanation": "The Services console manages service state and startup type.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1610,7 +1610,7 @@
     "correctIndex": 1,
     "explanation": "gpupdate /force reapplies Group Policy immediately.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1626,7 +1626,7 @@
     "correctIndex": 3,
     "explanation": "whoami displays the current user identity.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1642,7 +1642,7 @@
     "correctIndex": 2,
     "explanation": "FileVault is macOS full-disk encryption.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1658,7 +1658,7 @@
     "correctIndex": 0,
     "explanation": "Time Machine provides automated macOS backups.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1674,7 +1674,7 @@
     "correctIndex": 1,
     "explanation": "pwd prints the working directory.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1690,7 +1690,7 @@
     "correctIndex": 2,
     "explanation": "fsck checks and repairs Linux file systems.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1706,7 +1706,7 @@
     "correctIndex": 1,
     "explanation": "mount attaches a file system to a mount point.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1722,7 +1722,7 @@
     "correctIndex": 2,
     "explanation": "dnf is the package manager for RHEL/Fedora-family systems.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1738,7 +1738,7 @@
     "correctIndex": 2,
     "explanation": "Local user accounts are listed in /etc/passwd; hashes are in /etc/shadow.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1754,7 +1754,7 @@
     "correctIndex": 0,
     "explanation": "Cloud productivity suites provide browser-based co-authoring and storage.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1770,7 +1770,7 @@
     "correctIndex": 0,
     "explanation": "32-bit apps install under Program Files (x86) on 64-bit Windows.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1786,7 +1786,7 @@
     "correctIndex": 1,
     "explanation": "Safe Mode loads a minimal set of drivers/services for diagnosis.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1802,7 +1802,7 @@
     "correctIndex": 1,
     "explanation": "UEFI systems and >2 TB boot drives require GPT partitioning.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1818,7 +1818,7 @@
     "correctIndex": 2,
     "explanation": "Name-only failures point to DNS resolution.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1834,7 +1834,7 @@
     "correctIndex": 3,
     "explanation": "tracert shows the path/hops to a destination.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operating Systems",
     "format": "multiple-choice",
     "source": "bank"
@@ -1850,7 +1850,7 @@
     "correctIndex": 3,
     "explanation": "Zero trust verifies every request regardless of network location.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1866,7 +1866,7 @@
     "correctIndex": 2,
     "explanation": "SAML federation enables SSO across applications.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1882,7 +1882,7 @@
     "correctIndex": 1,
     "explanation": "Time-based one-time passwords are a common MFA factor.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1898,7 +1898,7 @@
     "correctIndex": 1,
     "explanation": "Extended detection and response correlates telemetry across sources; EDR covers endpoints.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1914,7 +1914,7 @@
     "correctIndex": 0,
     "explanation": "Malicious QR codes leading to phishing pages are quishing.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1930,7 +1930,7 @@
     "correctIndex": 1,
     "explanation": "BEC uses executive impersonation to trick staff into payments.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1946,7 +1946,7 @@
     "correctIndex": 1,
     "explanation": "Phishing by SMS text message is smishing.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1962,7 +1962,7 @@
     "correctIndex": 2,
     "explanation": "Ransomware encrypts data and extorts payment.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1978,7 +1978,7 @@
     "correctIndex": 2,
     "explanation": "Fileless malware operates in memory using legitimate tools.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -1994,7 +1994,7 @@
     "correctIndex": 2,
     "explanation": "Stalkerware covertly monitors a victim's device activity.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2010,7 +2010,7 @@
     "correctIndex": 3,
     "explanation": "After investigating/verifying symptoms, quarantine stops spread before remediation.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2026,7 +2026,7 @@
     "correctIndex": 0,
     "explanation": "Persistent infection calls for reimage/reinstall per the removal procedure.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2042,7 +2042,7 @@
     "correctIndex": 0,
     "explanation": "Least privilege limits access to what a role requires.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2058,7 +2058,7 @@
     "correctIndex": 3,
     "explanation": "BitLocker provides full-volume encryption.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2074,7 +2074,7 @@
     "correctIndex": 2,
     "explanation": "Secure Boot plus firmware password/boot restrictions prevent unauthorized booting.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2090,7 +2090,7 @@
     "correctIndex": 3,
     "explanation": "Sensitive media requires verified sanitization or destruction.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2106,7 +2106,7 @@
     "correctIndex": 1,
     "explanation": "DLP monitors and blocks exfiltration of sensitive data.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2122,7 +2122,7 @@
     "correctIndex": 0,
     "explanation": "Just-in-time access limits privilege to when it is needed.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2138,7 +2138,7 @@
     "correctIndex": 3,
     "explanation": "WPA3 is the current strongest Wi-Fi security; hiding the SSID is not security.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2154,7 +2154,7 @@
     "correctIndex": 2,
     "explanation": "RADIUS provides centralized authentication for WPA2/WPA3-Enterprise.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2170,7 +2170,7 @@
     "correctIndex": 3,
     "explanation": "Baiting lures victims with tempting media or offers.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2186,7 +2186,7 @@
     "correctIndex": 3,
     "explanation": "Unique long passphrases in a manager resist reuse and guessing.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2202,7 +2202,7 @@
     "correctIndex": 3,
     "explanation": "Browser hijackers/PUPs require removal and a malware scan.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2218,7 +2218,7 @@
     "correctIndex": 0,
     "explanation": "Legitimate IT never asks for passwords by email; report phishing.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2234,7 +2234,7 @@
     "correctIndex": 2,
     "explanation": "Hardening reduces attack surface: patch, disable unused services, least privilege.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Security",
     "format": "multiple-choice",
     "source": "bank"
@@ -2250,7 +2250,7 @@
     "correctIndex": 0,
     "explanation": "Event logs identify the fault; repair/rollback is least disruptive.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2266,7 +2266,7 @@
     "correctIndex": 0,
     "explanation": "Driver-caused BSODs are fixed by rolling back the driver in Safe Mode.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2282,7 +2282,7 @@
     "correctIndex": 0,
     "explanation": "Redirects and toolbars indicate hijacker/PUP software.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2298,7 +2298,7 @@
     "correctIndex": 1,
     "explanation": "The Startup tab controls programs launched at sign-in.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2314,7 +2314,7 @@
     "correctIndex": 0,
     "explanation": "The update troubleshooter diagnoses common update failures.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2330,7 +2330,7 @@
     "correctIndex": 1,
     "explanation": "Wrong program opening files indicates broken file associations.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2346,7 +2346,7 @@
     "correctIndex": 0,
     "explanation": "App/OS version mismatch is fixed by updating/reinstalling the app first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2362,7 +2362,7 @@
     "correctIndex": 0,
     "explanation": "Profile load failures typically mean profile corruption.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2378,7 +2378,7 @@
     "correctIndex": 1,
     "explanation": "An SSD removes the storage bottleneck on HDD systems.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2394,7 +2394,7 @@
     "correctIndex": 1,
     "explanation": "Sudden access denial points to permission changes.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2410,7 +2410,7 @@
     "correctIndex": 2,
     "explanation": "Service logon failures commonly follow credential changes.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2426,7 +2426,7 @@
     "correctIndex": 3,
     "explanation": "Freeing space allows updates and normal operation.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2442,7 +2442,7 @@
     "correctIndex": 2,
     "explanation": "Lockouts often come from stale credentials retrying; unlock and clear them.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2458,7 +2458,7 @@
     "correctIndex": 3,
     "explanation": "Battery-usage stats identify the runaway app.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2474,7 +2474,7 @@
     "correctIndex": 0,
     "explanation": "Search depends on the indexing service.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2490,7 +2490,7 @@
     "correctIndex": 3,
     "explanation": "Wrong system time breaks certificate validity checks.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2506,7 +2506,7 @@
     "correctIndex": 3,
     "explanation": "Stale pairings commonly block re-pairing; remove and re-pair.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2522,7 +2522,7 @@
     "correctIndex": 2,
     "explanation": "Touch offset after replacement calls for calibration.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2538,7 +2538,7 @@
     "correctIndex": 0,
     "explanation": "Single-app print problems point to app settings, not the printer.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2554,7 +2554,7 @@
     "correctIndex": 2,
     "explanation": "Resource saturation or a huge/corrupt file causes app-specific freezes.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2570,7 +2570,7 @@
     "correctIndex": 2,
     "explanation": "Residual PUPs/startup items persist after first-pass removal.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Software Troubleshooting",
     "format": "multiple-choice",
     "source": "bank"
@@ -2586,7 +2586,7 @@
     "correctIndex": 1,
     "explanation": "ESD straps equalize potential and protect components.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2602,7 +2602,7 @@
     "correctIndex": 1,
     "explanation": "Illegal content requires stopping and following policy/law-enforcement notification.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2618,7 +2618,7 @@
     "correctIndex": 3,
     "explanation": "Documentation preserves history for the team and customer.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2634,7 +2634,7 @@
     "correctIndex": 2,
     "explanation": "Proper lifting uses legs and assistance for heavy equipment.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2650,7 +2650,7 @@
     "correctIndex": 1,
     "explanation": "Standard changes are pre-approved, low-risk, and repeatable.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2666,7 +2666,7 @@
     "correctIndex": 3,
     "explanation": "Emergency changes expedite approval for urgent fixes.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2682,7 +2682,7 @@
     "correctIndex": 0,
     "explanation": "Incremental backups copy changes since the last backup and clear archive bits.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2698,7 +2698,7 @@
     "correctIndex": 0,
     "explanation": "Differential backups grow until the next full backup and do not clear archive bits.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2714,7 +2714,7 @@
     "correctIndex": 1,
     "explanation": "3-2-1: three copies, two media, one offsite.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2730,7 +2730,7 @@
     "correctIndex": 3,
     "explanation": "Order of volatility: RAM/cache are most volatile and collected first.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2746,7 +2746,7 @@
     "correctIndex": 0,
     "explanation": "Professional communication de-escalates with empathy and clear next steps.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2762,7 +2762,7 @@
     "correctIndex": 0,
     "explanation": "Toner and batteries require regulated recycling/disposal.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2778,7 +2778,7 @@
     "correctIndex": 0,
     "explanation": "AI hallucination is fabricated output presented as fact.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2794,7 +2794,7 @@
     "correctIndex": 1,
     "explanation": "Public AI tools may retain/expose private data; policy governs acceptable use.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2810,7 +2810,7 @@
     "correctIndex": 1,
     "explanation": "AI misuse policies address plagiarism and acceptable use.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2826,7 +2826,7 @@
     "correctIndex": 0,
     "explanation": "PowerShell scripts use the .ps1 extension.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2842,7 +2842,7 @@
     "correctIndex": 1,
     "explanation": "SPICE is a remote display protocol; Remote Assistance is removed from current objectives.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2858,7 +2858,7 @@
     "correctIndex": 2,
     "explanation": "Backups and consent protect the customer before risky changes.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"
@@ -2874,7 +2874,7 @@
     "correctIndex": 1,
     "explanation": "Temperature/humidity control protects hardware reliability.",
     "level": "Junior",
-    "track": "A+ cert exam",
+    "track": "A+",
     "subject": "Core 2: Operational Procedures",
     "format": "multiple-choice",
     "source": "bank"

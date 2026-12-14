@@ -44,9 +44,9 @@ export async function startQuizAction(
 
   const { level, track, length: lengthRaw } = parsed.data;
   const subject =
-    track === "A+ cert exam" &&
+    track === "A+" &&
     parsed.data.subject &&
-    (SUBJECTS["A+ cert exam"] as readonly string[]).includes(parsed.data.subject)
+    (SUBJECTS["A+"] as readonly string[]).includes(parsed.data.subject)
       ? parsed.data.subject
       : undefined;
 
@@ -145,7 +145,7 @@ export async function extendUnlimitedAction(
     track: attempt.track as (typeof TRACKS)[number],
     count: 5,
     subject:
-      attempt.track === "A+ cert exam" && attempt.subject !== "Mixed"
+      attempt.track === "A+" && attempt.subject !== "Mixed"
         ? attempt.subject
         : undefined,
     excludeIds: attempt.questionIds.map((id) => id.toString()),

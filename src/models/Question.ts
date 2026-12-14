@@ -22,7 +22,7 @@ const questionSchema = new Schema(
     track: {
       type: String,
       required: true,
-      enum: ["Frontend", "A+", "A+ cert exam"],
+      enum: ["Frontend", "A+"],
     },
     subject: { type: String, required: true, index: true },
     format: { type: String, default: "multiple-choice" },

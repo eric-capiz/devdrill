@@ -43,9 +43,9 @@ export async function getQuestionsForQuiz(opts: {
     (
       await Question.find({
         track: opts.track,
-        // The A+ cert exam bank is a single exam level; serve it at any
+        // The A+ cert bank is a single exam level; serve it at any
         // picked level and narrow by Core 1/Core 2 subject instead.
-        ...(opts.track === "A+ cert exam" ? {} : { level: opts.level }),
+        ...(opts.track === "A+" ? {} : { level: opts.level }),
         ...(opts.subject ? { subject: opts.subject } : {}),
         source: "bank",
         ...(excludeObjectIds.length

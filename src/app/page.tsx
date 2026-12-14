@@ -20,8 +20,7 @@ function bestLabel(track: string, subject: string, level: string) {
 
 const TRACK_BLURBS: Record<string, string> = {
   Frontend: "Pixels, components, and the DOM under pressure.",
-  "A+": "Hardware, networking, and everything CompTIA A+ throws at you.",
-  "A+ cert exam": "CompTIA A+ Core 1 and Core 2, exam-style. No notes allowed.",
+  "A+": "CompTIA A+ Core 1 and Core 2, exam-style. No notes allowed.",
 };
 
 export default async function HomePage() {

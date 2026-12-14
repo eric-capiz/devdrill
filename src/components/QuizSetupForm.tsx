@@ -21,7 +21,7 @@ export function QuizSetupForm({
     initialLevel ?? "Junior",
   );
   const [track, setTrack] = useState<Track>(initialTrack ?? "Frontend");
-  const [subject, setSubject] = useState<string>(SUBJECTS["A+ cert exam"][0]);
+  const [subject, setSubject] = useState<string>(SUBJECTS["A+"][0]);
   const [length, setLength] = useState<string>(initialLength ?? "5");
   const [state, formAction, pending] = useActionState(startQuizAction, initial);
 
@@ -69,13 +69,13 @@ export function QuizSetupForm({
         </div>
       </fieldset>
 
-      {track === "A+ cert exam" ? (
+      {track === "A+" ? (
         <fieldset>
           <legend className="font-display text-xl tracking-wide text-[var(--spot)] sm:text-2xl">
             EXAM SUBJECT
           </legend>
           <div className="mt-3 flex flex-wrap gap-2">
-            {SUBJECTS["A+ cert exam"].map((s) => (
+            {SUBJECTS["A+"].map((s) => (
               <label key={s} className={`chip ${subject === s ? "chip-active" : ""}`}>
                 <input type="radio" name="subject" value={s} checked={subject === s} onChange={() => setSubject(s)} className="sr-only" />
                 {s}

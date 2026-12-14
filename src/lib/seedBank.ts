@@ -7,7 +7,7 @@ import { LEVELS, SUBJECTS, TRACKS } from "@/lib/catalog";
 import { BankMeta } from "@/models/BankMeta";
 import { Question } from "@/models/Question";
 
-export const BANK_VERSION = 4;
+export const BANK_VERSION = 5;
 
 const bankEntrySchema = z
   .object({
@@ -49,7 +49,7 @@ export function bankKey(entry: {
     .digest("hex");
 }
 
-const BANK_FILES = ["frontend.json", "aplus.json", "aplus-cert.json"] as const;
+const BANK_FILES = ["frontend.json", "aplus-cert.json"] as const;
 
 let seeded = false;
 const seededFiles = new Set<string>();
@@ -104,8 +104,11 @@ export async function ensureBankSeeded() {
     console.log(`[seedBank] Seeded ${upserted} questions from ${file}`);
   }
 
+  // Prune bank questions from retired tracks (old A+ / A+ cert exam split).
+  await Question.deleteMany({ source: "bank", track: { $nin: [...TRACKS] } });
+
   // Prune stale bank questions removed from the files (e.g. replaced
-  // A+ cert exam items) so only the current bank is served.
+  // A+ cert items) so only the current bank is served.
   for (const [track, keys] of bankKeysByTrack) {
     const result = await Question.deleteMany({
       track: track as (typeof TRACKS)[number],
