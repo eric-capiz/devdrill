@@ -121,7 +121,7 @@ export default async function HomePage() {
             [
               "03",
               "KNOW WHEN TO WALK",
-              "A wrong answer ends the run — you keep your last safe haven ($1K, $32K). Or walk away anytime and bank what you've climbed.",
+              "Wrong answers don't end the run — finish every question. Winnings match your total correct answers.",
               "board-tile-accent-cyan",
             ],
           ].map(([num, title, copy, accent], i) => (
