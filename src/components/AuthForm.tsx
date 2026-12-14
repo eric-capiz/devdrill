@@ -64,7 +64,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       <div>
         <label
           htmlFor="username"
-          className="mb-1.5 block text-sm font-extrabold uppercase tracking-wide text-[var(--ink)]"
+          className="mb-1.5 block text-sm font-extrabold uppercase tracking-wide text-[var(--spot)]"
         >
           Username
         </label>
@@ -86,7 +86,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         <div>
           <label
             htmlFor="email"
-            className="mb-1.5 block text-sm font-extrabold uppercase tracking-wide text-[var(--ink)]"
+            className="mb-1.5 block text-sm font-extrabold uppercase tracking-wide text-[var(--spot)]"
           >
             Email
           </label>
@@ -109,7 +109,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       <div>
         <label
           htmlFor="password"
-          className="mb-1.5 block text-sm font-extrabold uppercase tracking-wide text-[var(--ink)]"
+          className="mb-1.5 block text-sm font-extrabold uppercase tracking-wide text-[var(--spot)]"
         >
           Password
         </label>
@@ -125,7 +125,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
           <button
             type="button"
             onClick={() => setShowPassword((v) => !v)}
-            className="icon-btn absolute right-3 top-1/2 -translate-y-1/2 rounded-md p-1 text-[var(--ink)]/60"
+            className="icon-btn absolute right-3 top-1/2 -translate-y-1/2 rounded-md p-1 text-[var(--muted)]"
             aria-label={showPassword ? "Hide password" : "Show password"}
             aria-pressed={showPassword}
           >
@@ -159,13 +159,13 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         </button>
       </Buzzer>
 
-      <p className="text-center text-sm font-semibold text-[var(--ink)]/70">
+      <p className="text-center text-sm font-semibold text-[var(--muted)]">
         {mode === "login" ? (
           <>
             New contestant?{" "}
             <Link
               href="/signup"
-              className="text-link font-extrabold !text-[var(--curtain)]"
+              className="text-link font-extrabold !text-[var(--lime)]"
             >
               Sign up
             </Link>
@@ -175,7 +175,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
             Already booked?{" "}
             <Link
               href="/login"
-              className="text-link font-extrabold !text-[var(--stage)]"
+              className="text-link font-extrabold !text-[var(--lime)]"
             >
               Log in
             </Link>
