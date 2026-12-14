@@ -7,7 +7,7 @@ import { LEVELS, SUBJECTS, TRACKS } from "@/lib/catalog";
 import { BankMeta } from "@/models/BankMeta";
 import { Question } from "@/models/Question";
 
-export const BANK_VERSION = 3;
+export const BANK_VERSION = 4;
 
 const bankEntrySchema = z
   .object({
@@ -64,6 +64,7 @@ export async function ensureBankSeeded() {
     return;
   }
 
+  const bankKeysByTrack = new Map<string, Set<string>>();
   for (const file of BANK_FILES) {
     if (seededFiles.has(file)) continue;
     const filePath = path.join(process.cwd(), "data", "questions", file);
@@ -88,6 +89,10 @@ export async function ensureBankSeeded() {
       }
       const entry = parsed.data;
       const key = bankKey(entry);
+      if (!bankKeysByTrack.has(entry.track)) {
+        bankKeysByTrack.set(entry.track, new Set());
+      }
+      bankKeysByTrack.get(entry.track)?.add(key);
       await Question.updateOne(
         { key },
         { $set: { ...entry, source: "bank", origin: entry.source, key } },
@@ -97,6 +102,21 @@ export async function ensureBankSeeded() {
     }
     seededFiles.add(file);
     console.log(`[seedBank] Seeded ${upserted} questions from ${file}`);
+  }
+
+  // Prune stale bank questions removed from the files (e.g. replaced
+  // A+ cert exam items) so only the current bank is served.
+  for (const [track, keys] of bankKeysByTrack) {
+    const result = await Question.deleteMany({
+      track: track as (typeof TRACKS)[number],
+      source: "bank",
+      key: { $nin: [...keys] },
+    });
+    if (result.deletedCount > 0) {
+      console.log(
+        `[seedBank] Pruned ${result.deletedCount} stale ${track} questions`,
+      );
+    }
   }
 
   if (BANK_FILES.every((f) => seededFiles.has(f))) {
