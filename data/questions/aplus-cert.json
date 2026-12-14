@@ -1,0 +1,1442 @@
+[
+  {
+    "prompt": "A laptop battery is swelling and pushing the touchpad up. What should the technician do first?",
+    "choices": [
+      "Puncture the battery to release pressure",
+      "Stop using the laptop, power it down, and remove/replace the battery safely",
+      "Freeze the battery overnight",
+      "Keep using it on AC power only"
+    ],
+    "correctIndex": 1,
+    "explanation": "A swollen lithium battery is a fire hazard. Power down, stop using it, and replace it following safe disposal procedures.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which display technology uses an LED backlight behind an LCD panel?",
+    "choices": [
+      "OLED",
+      "Plasma",
+      "LED-backlit LCD",
+      "E-ink"
+    ],
+    "correctIndex": 2,
+    "explanation": "LED-backlit LCDs use LEDs as the light source behind a liquid crystal panel; OLED pixels emit their own light.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A user wants to connect a phone to a car's hands-free system and stream audio. Which technology is used?",
+    "choices": [
+      "Bluetooth",
+      "NFC",
+      "Zigbee",
+      "Infrared"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bluetooth pairs phones with car audio and hands-free calling systems.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which component in a laptop is most likely replaced to upgrade wireless from Wi-Fi 5 to Wi-Fi 6E?",
+    "choices": [
+      "Bluetooth dongle only",
+      "WWAN card",
+      "M.2 wireless card",
+      "Ethernet controller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Laptop Wi-Fi is usually on a replaceable M.2 wireless card (with antenna leads attached).",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A tablet screen responds to touch in some areas but not others after a drop. What is the most likely failed part?",
+    "choices": [
+      "Digitizer",
+      "GPU",
+      "Backlight",
+      "Inverter"
+    ],
+    "correctIndex": 0,
+    "explanation": "The digitizer layer senses touch; partial touch loss after impact points to digitizer damage.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which port on a modern laptop commonly carries video, data, and charging over one cable?",
+    "choices": [
+      "USB-A",
+      "HDMI",
+      "VGA",
+      "USB-C / Thunderbolt"
+    ],
+    "correctIndex": 3,
+    "explanation": "USB-C, especially Thunderbolt, can carry DisplayPort video, USB data, and USB Power Delivery charging.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A phone will not charge with a known-good cable and adapter. What is a good first check?",
+    "choices": [
+      "Replace the battery immediately",
+      "Replace the motherboard",
+      "Factory reset the phone",
+      "Inspect and clean debris from the charging port"
+    ],
+    "correctIndex": 3,
+    "explanation": "Lint and debris packed in the port commonly prevent the plug from seating; clean it carefully first.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What does MDM software primarily allow an organization to do?",
+    "choices": [
+      "Increase cellular signal",
+      "Enforce policies, push apps, and remotely wipe managed mobile devices",
+      "Unlock carrier-locked phones",
+      "Overclock employee phones"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mobile device management enforces security policy, deploys apps, and can remotely lock or wipe devices.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which synchronization method keeps phone contacts and calendar updated across devices automatically?",
+    "choices": [
+      "Bluetooth file transfer",
+      "Cloud synchronization",
+      "SD card swapping",
+      "USB mass storage"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cloud sync services keep contacts, calendars, and mail consistent across signed-in devices.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A laptop works on AC but dies instantly when unplugged, and the battery shows 0% and not charging. Most likely cause?",
+    "choices": [
+      "Failed battery",
+      "Corrupt BIOS",
+      "Failed fan",
+      "Bad RAM"
+    ],
+    "correctIndex": 0,
+    "explanation": "A battery that holds no charge and will not charge has typically reached end of life.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Mobile Devices",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which port does HTTPS use by default?",
+    "choices": [
+      "22",
+      "3389",
+      "80",
+      "443"
+    ],
+    "correctIndex": 3,
+    "explanation": "HTTPS uses TCP port 443; HTTP uses 80.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A small office needs one device to connect wired PCs and also route traffic to the internet. Which device fits?",
+    "choices": [
+      "Repeater",
+      "Router with built-in switch ports",
+      "Patch panel",
+      "Hub"
+    ],
+    "correctIndex": 1,
+    "explanation": "A SOHO router routes to the ISP and its LAN switch ports connect wired clients.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What does DHCP do on a network?",
+    "choices": [
+      "Automatically assigns IP addresses and settings to clients",
+      "Resolves names to IP addresses",
+      "Encrypts wireless traffic",
+      "Filters spam email"
+    ],
+    "correctIndex": 0,
+    "explanation": "DHCP leases IP addresses plus settings like gateway and DNS to clients.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which cable type is rated for 10 Gbps Ethernet up to 55 meters?",
+    "choices": [
+      "RG-6 coax",
+      "Cat 5",
+      "Cat 5e",
+      "Cat 6"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cat 6 supports 10GBASE-T to about 55 m; Cat 6a reaches 100 m.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A PC gets address 169.254.10.5. What does this indicate?",
+    "choices": [
+      "DHCP failed and it self-assigned an APIPA address",
+      "DNS is working correctly",
+      "It has a static public IP",
+      "It is on a VPN"
+    ],
+    "correctIndex": 0,
+    "explanation": "169.254.x.x is link-local APIPA, assigned when no DHCP server responds.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which Wi-Fi band generally offers longer range but lower top speed?",
+    "choices": [
+      "5 GHz",
+      "6 GHz",
+      "60 GHz",
+      "2.4 GHz"
+    ],
+    "correctIndex": 3,
+    "explanation": "2.4 GHz propagates farther and through walls better, but is slower and more crowded.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is the purpose of a default gateway?",
+    "choices": [
+      "Resolve hostnames",
+      "Assign IP addresses",
+      "Forward traffic destined for other networks",
+      "Provide wireless coverage"
+    ],
+    "correctIndex": 2,
+    "explanation": "The gateway is the router interface clients use to reach other networks, including the internet.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which protocol translates domain names like example.com into IP addresses?",
+    "choices": [
+      "FTP",
+      "DNS",
+      "SNMP",
+      "DHCP"
+    ],
+    "correctIndex": 1,
+    "explanation": "DNS resolves names to IP addresses.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A technician needs to test whether a cable run has correct pinouts end to end. Which tool?",
+    "choices": [
+      "Multimeter",
+      "Cable tester",
+      "Loopback plug only",
+      "Toner probe"
+    ],
+    "correctIndex": 1,
+    "explanation": "A cable tester verifies continuity and pinout/wiremap of a run.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which address is a private IPv4 address?",
+    "choices": [
+      "203.0.113.5",
+      "192.168.1.10",
+      "172.217.14.206",
+      "8.8.8.8"
+    ],
+    "correctIndex": 1,
+    "explanation": "192.168.0.0/16 is private RFC 1918 space, as are 10/8 and 172.16/12.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which RAM type is used in most current desktop PCs and has 288 pins?",
+    "choices": [
+      "RDRAM",
+      "SO-DIMM only",
+      "DDR4/DDR5 DIMM",
+      "DDR3"
+    ],
+    "correctIndex": 2,
+    "explanation": "Modern desktops use 288-pin DDR4 or DDR5 DIMMs; laptops use SO-DIMMs.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A PC needs fast storage with no moving parts for the OS. Best choice?",
+    "choices": [
+      "Tape drive",
+      "5400 RPM HDD",
+      "DVD-RW",
+      "NVMe SSD"
+    ],
+    "correctIndex": 3,
+    "explanation": "NVMe SSDs over PCIe are the fastest common boot storage with no moving parts.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What does a PSU's wattage rating indicate?",
+    "choices": [
+      "Its efficiency percentage",
+      "How much power it draws from the wall at idle",
+      "Maximum power it can supply to components",
+      "Fan speed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wattage is the maximum DC output the supply can deliver to components.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which motherboard form factor is the smallest of these?",
+    "choices": [
+      "E-ATX",
+      "ATX",
+      "Micro-ATX",
+      "Mini-ITX"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mini-ITX (6.7 x 6.7 in) is smaller than Micro-ATX and ATX.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A user needs to connect two monitors and a VR headset with high refresh rates. Which component matters most?",
+    "choices": [
+      "NIC",
+      "GPU",
+      "Optical drive",
+      "Sound card"
+    ],
+    "correctIndex": 1,
+    "explanation": "The graphics card drives displays and VR; check its outputs and performance.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which RAID level mirrors data across two drives with no parity?",
+    "choices": [
+      "RAID 5",
+      "RAID 0",
+      "RAID 1",
+      "RAID 6"
+    ],
+    "correctIndex": 2,
+    "explanation": "RAID 1 mirrors; RAID 0 stripes with no redundancy.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is thermal paste used for?",
+    "choices": [
+      "Glue the CPU to the socket",
+      "Lubricate the fan",
+      "Insulate the motherboard",
+      "Fill microscopic gaps between CPU and heatsink for heat transfer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Thermal compound improves heat conduction between the CPU heat spreader and cooler.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which connector supplies main power to a modern motherboard?",
+    "choices": [
+      "24-pin ATX",
+      "6-pin PCIe",
+      "4-pin Molex",
+      "SATA power"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 24-pin ATX connector is the main motherboard power feed.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A printer prints faded pages on one side. For a laser printer, a likely cause is?",
+    "choices": [
+      "Low toner or worn drum",
+      "Empty ink cartridge",
+      "Wrong paper size setting",
+      "USB cable too long"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fading on laser output commonly means low toner or a worn imaging drum.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which CPU socket feature must match between processor and motherboard?",
+    "choices": [
+      "Cache size",
+      "Core count",
+      "Socket type and chipset support",
+      "Boost clock"
+    ],
+    "correctIndex": 2,
+    "explanation": "The CPU must physically fit the socket and be supported by the chipset/BIOS.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is a hypervisor?",
+    "choices": [
+      "Antivirus for servers",
+      "Software that creates and runs virtual machines",
+      "A cloud billing tool",
+      "A type of RAID controller"
+    ],
+    "correctIndex": 1,
+    "explanation": "A hypervisor abstracts hardware so multiple VMs can share one physical host.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which cloud model gives the customer virtual servers and storage while the provider manages the hardware?",
+    "choices": [
+      "DaaS only",
+      "SaaS",
+      "PaaS",
+      "IaaS"
+    ],
+    "correctIndex": 3,
+    "explanation": "Infrastructure as a Service provides VMs, storage, and networking on provider hardware.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A company uses web-based email and office apps hosted by a vendor. Which model is that?",
+    "choices": [
+      "IaaS",
+      "SaaS",
+      "On-premises",
+      "PaaS"
+    ],
+    "correctIndex": 1,
+    "explanation": "Software as a Service delivers finished applications over the internet.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What must be enabled in BIOS/UEFI for most desktop virtualization software to run 64-bit guests well?",
+    "choices": [
+      "Wake-on-LAN",
+      "Fast Boot",
+      "Hardware virtualization (VT-x/AMD-V)",
+      "Secure Boot"
+    ],
+    "correctIndex": 2,
+    "explanation": "VT-x/AMD-V CPU virtualization extensions should be enabled for hypervisors.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which term describes running multiple isolated OS instances on one physical machine?",
+    "choices": [
+      "Virtualization",
+      "Mirroring",
+      "Load balancing",
+      "Clustering"
+    ],
+    "correctIndex": 0,
+    "explanation": "Virtualization partitions one host into multiple virtual machines.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A VM needs more RAM than the host physically has free. What will likely happen?",
+    "choices": [
+      "Nothing changes",
+      "It runs faster",
+      "Performance degrades due to swapping/ballooning, or it fails to start",
+      "The host adds RAM automatically"
+    ],
+    "correctIndex": 2,
+    "explanation": "Overcommitting memory causes paging and severe slowdowns or start failures.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which cloud characteristic means resources scale up or down automatically with demand?",
+    "choices": [
+      "Pooling",
+      "Multi-tenancy",
+      "Metering",
+      "Elasticity"
+    ],
+    "correctIndex": 3,
+    "explanation": "Elasticity is rapid scaling of resources to match workload demand.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is a snapshot of a virtual machine?",
+    "choices": [
+      "A saved point-in-time state of the VM's disks/settings",
+      "A network capture",
+      "A backup of the host BIOS",
+      "A screenshot of the desktop"
+    ],
+    "correctIndex": 0,
+    "explanation": "Snapshots capture VM state so you can revert; they are not a substitute for backups.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which service model is a hosted development platform where you deploy code without managing servers?",
+    "choices": [
+      "PaaS",
+      "IaaS",
+      "Bare metal",
+      "SaaS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Platform as a Service abstracts servers and runtime so developers deploy code.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A business wants desktops hosted in the cloud and streamed to thin clients. This is best described as?",
+    "choices": [
+      "VDI / DaaS",
+      "PXE boot",
+      "VPN",
+      "RAID"
+    ],
+    "correctIndex": 0,
+    "explanation": "Virtual desktop infrastructure / Desktop as a Service hosts desktops centrally.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Virtualization and Cloud Computing",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A PC shows no display but fans spin and drives sound normal. What is a good first step?",
+    "choices": [
+      "Reseat RAM and check monitor input/cable",
+      "Replace the motherboard",
+      "Reinstall Windows",
+      "Replace the PSU immediately"
+    ],
+    "correctIndex": 0,
+    "explanation": "No-video with power often traces to RAM seating or display connection; check basics first.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Following the CompTIA troubleshooting methodology, what comes after identifying the problem?",
+    "choices": [
+      "Establish a theory of probable cause",
+      "Implement the solution",
+      "Verify full system functionality",
+      "Document findings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Steps: identify, establish theory, test theory, plan, implement, verify, document.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A user reports intermittent Wi-Fi drops only in one room. Most likely cause?",
+    "choices": [
+      "Weak signal / interference in that location",
+      "Expired DHCP lease",
+      "DNS failure",
+      "Bad Ethernet cable"
+    ],
+    "correctIndex": 0,
+    "explanation": "Location-specific drops point to coverage or interference, not name resolution.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A hard drive makes clicking noises and files are disappearing. Best immediate action?",
+    "choices": [
+      "Run a full format",
+      "Back up data now and plan replacement",
+      "Ignore it",
+      "Defragment it"
+    ],
+    "correctIndex": 1,
+    "explanation": "Clicking indicates mechanical failure; preserve data first, then replace.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "After installing new RAM, the PC beeps repeatedly and will not POST. Likely cause?",
+    "choices": [
+      "Expired antivirus",
+      "Monitor brightness",
+      "Full hard drive",
+      "RAM not seated or incompatible"
+    ],
+    "correctIndex": 3,
+    "explanation": "POST beep codes after a RAM change usually mean seating or compatibility issues.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A printer queue shows jobs stuck and nothing prints, but the printer is online. First step?",
+    "choices": [
+      "Replace the printer",
+      "Reinstall the OS",
+      "Restart the print spooler and clear the queue",
+      "Change the IP address"
+    ],
+    "correctIndex": 2,
+    "explanation": "A hung spooler/queue is the common cause; clear it and restart the service.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "One PC cannot reach the internet but others can; it has a valid IP. What should you check next?",
+    "choices": [
+      "The ISP's backbone",
+      "Replace the switch",
+      "Gateway and DNS settings on that PC",
+      "Reimage every PC"
+    ],
+    "correctIndex": 2,
+    "explanation": "Single-host issues usually live in that host's gateway/DNS/proxy settings.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A laptop overheats and shuts down during games. Most likely maintenance fix?",
+    "choices": [
+      "Disable the GPU",
+      "Replace the battery",
+      "Add more RAM",
+      "Clean dust from fans/heatsink and verify airflow"
+    ],
+    "correctIndex": 3,
+    "explanation": "Dust-clogged cooling causes thermal shutdown under load.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Users report slow network only when a specific old hub-connected device transfers files. Why?",
+    "choices": [
+      "Hubs share bandwidth and cause collisions for all ports",
+      "The cable is too new",
+      "DNS is slow",
+      "IPv6 is enabled"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hubs broadcast to all ports in one collision domain, dragging down performance.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A PC randomly reboots under load with no error screen. Which component is a prime suspect?",
+    "choices": [
+      "Keyboard",
+      "Monitor cable",
+      "Mouse driver",
+      "PSU failing under load"
+    ],
+    "correctIndex": 3,
+    "explanation": "Random power-off/reboot under load often indicates a weak or failing power supply.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which Windows tool shows running processes and lets you end a hung application?",
+    "choices": [
+      "Task Manager",
+      "Disk Management",
+      "Device Manager",
+      "Event Viewer"
+    ],
+    "correctIndex": 0,
+    "explanation": "Task Manager lists processes/apps and can end unresponsive ones.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What does the Windows command ipconfig /flushdns do?",
+    "choices": [
+      "Resets the network adapter",
+      "Shows routing table",
+      "Renews the IP lease",
+      "Clears the DNS resolver cache"
+    ],
+    "correctIndex": 3,
+    "explanation": "It empties cached DNS lookups so fresh resolution occurs.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which file system is the default for modern Windows installations?",
+    "choices": [
+      "exFAT",
+      "FAT32",
+      "ext4",
+      "NTFS"
+    ],
+    "correctIndex": 3,
+    "explanation": "Windows installs on NTFS, which supports permissions, encryption, and journaling.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A user needs to run a legacy 32-bit Windows app. On 64-bit Windows, where do 32-bit program files usually live?",
+    "choices": [
+      "C:\\Users",
+      "C:\\Program Files (x86)",
+      "C:\\Windows\\System32",
+      "C:\\Program Files"
+    ],
+    "correctIndex": 1,
+    "explanation": "32-bit apps install under Program Files (x86) on 64-bit Windows.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which macOS feature provides built-in full-disk encryption?",
+    "choices": [
+      "Gatekeeper",
+      "Spotlight",
+      "FileVault",
+      "Time Machine"
+    ],
+    "correctIndex": 2,
+    "explanation": "FileVault encrypts the startup disk on macOS.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "In Linux, which command shows the current working directory?",
+    "choices": [
+      "pwd",
+      "whoami",
+      "cd",
+      "ls"
+    ],
+    "correctIndex": 0,
+    "explanation": "pwd prints the working directory path.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is the purpose of Windows Safe Mode?",
+    "choices": [
+      "Disable all security",
+      "Factory reset",
+      "Faster gaming",
+      "Boot with minimal drivers/services for troubleshooting"
+    ],
+    "correctIndex": 3,
+    "explanation": "Safe Mode loads a minimal set so you can diagnose driver/software problems.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which Windows edition feature allows joining a domain and using Group Policy?",
+    "choices": [
+      "Starter",
+      "Pro",
+      "Home",
+      "S mode"
+    ],
+    "correctIndex": 1,
+    "explanation": "Windows Pro (and Enterprise) supports domain join and Group Policy; Home does not.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A technician needs to partition and format a new drive in Windows. Which tool?",
+    "choices": [
+      "Registry Editor",
+      "Disk Management",
+      "Services",
+      "Performance Monitor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Disk Management initializes, partitions, and formats drives.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which command in Windows Command Prompt checks and repairs file system errors?",
+    "choices": [
+      "format",
+      "chkdsk",
+      "sfc /scannow",
+      "diskpart list"
+    ],
+    "correctIndex": 1,
+    "explanation": "chkdsk checks disk/file system integrity; sfc checks protected system files.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operating Systems",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which practice best protects against phishing?",
+    "choices": [
+      "Disable spam filtering",
+      "Reply asking if it is real",
+      "Verify sender and hover/inspect links before entering credentials",
+      "Click links quickly before they expire"
+    ],
+    "correctIndex": 2,
+    "explanation": "Check the sender domain and link destination; never enter credentials from an emailed link.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What does MFA add beyond a password?",
+    "choices": [
+      "A second factor such as a code, app approval, or biometric",
+      "A VPN tunnel",
+      "A longer password",
+      "Automatic updates"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multi-factor authentication requires something you know plus something you have/are.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which malware encrypts user files and demands payment?",
+    "choices": [
+      "Ransomware",
+      "Worm",
+      "Rootkit",
+      "Spyware"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ransomware encrypts data for extortion; offline backups are the recovery path.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A user should have only the permissions needed for their job. This principle is called?",
+    "choices": [
+      "Zero trust marketing",
+      "Separation of duties",
+      "Least privilege",
+      "Defense in depth"
+    ],
+    "correctIndex": 2,
+    "explanation": "Least privilege limits accounts to the minimum access required.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which Windows feature encrypts an entire drive?",
+    "choices": [
+      "SmartScreen",
+      "Defender Firewall",
+      "UAC",
+      "BitLocker"
+    ],
+    "correctIndex": 3,
+    "explanation": "BitLocker provides full-volume encryption on supported Windows editions.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is the main purpose of a firewall?",
+    "choices": [
+      "Filter network traffic based on rules",
+      "Assign IP addresses",
+      "Speed up downloads",
+      "Encrypt hard drives"
+    ],
+    "correctIndex": 0,
+    "explanation": "Firewalls allow or block traffic by rules on ports, addresses, and applications.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "An employee plugs in a found USB drive labeled 'Payroll'. This is an example of risk from?",
+    "choices": [
+      "Brute force",
+      "SQL injection",
+      "Social engineering / baiting",
+      "DDoS"
+    ],
+    "correctIndex": 2,
+    "explanation": "Baiting uses curiosity to get victims to run malicious media.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which password practice is strongest?",
+    "choices": [
+      "Long unique passphrases stored in a password manager",
+      "Reuse one complex password everywhere",
+      "Use your birthdate with a symbol",
+      "Change passwords daily to sequential ones"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unique long passphrases in a manager beat reuse and predictable rotation.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What should you do with a hard drive containing sensitive data before disposing of the PC?",
+    "choices": [
+      "Quick format it",
+      "Securely wipe or physically destroy the drive per policy",
+      "Sell it as-is",
+      "Delete the user folder"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sanitize media with approved wiping/destruction so data cannot be recovered.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which setting helps prevent unauthorized OS booting from USB on a secured PC?",
+    "choices": [
+      "Wake-on-LAN",
+      "Num Lock on boot",
+      "Fast startup",
+      "UEFI Secure Boot and BIOS password"
+    ],
+    "correctIndex": 3,
+    "explanation": "Secure Boot plus firmware password and boot-order lock deter alternate-media boots.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Security",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "An application crashes every time it opens after an update. Good first steps?",
+    "choices": [
+      "Replace the motherboard",
+      "Disable the firewall permanently",
+      "Format the drive",
+      "Check Event Viewer, repair/reinstall the app, roll back the update if needed"
+    ],
+    "correctIndex": 3,
+    "explanation": "Use logs to find the faulting module, then repair or roll back the change.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Windows shows a blue screen with a stop code after a driver install. Best approach?",
+    "choices": [
+      "Disable Windows Update forever",
+      "Ignore it",
+      "Replace RAM first",
+      "Boot Safe Mode and roll back/uninstall the driver"
+    ],
+    "correctIndex": 3,
+    "explanation": "Safe Mode lets you remove the faulty driver causing the BSOD.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A browser redirects searches to unknown sites and shows extra toolbars. Likely cause?",
+    "choices": [
+      "Failing SSD",
+      "DNS server outage",
+      "Malware / browser hijacker (PUP)",
+      "Low RAM"
+    ],
+    "correctIndex": 2,
+    "explanation": "Redirects and toolbars indicate potentially unwanted programs or malware.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A PC is very slow at startup with many programs launching. Where do you disable startup apps in Windows?",
+    "choices": [
+      "Task Manager Startup tab",
+      "Device Manager",
+      "BIOS only",
+      "Disk Management"
+    ],
+    "correctIndex": 0,
+    "explanation": "Task Manager's Startup tab controls logon programs.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "An update repeatedly fails to install. Which built-in tool should you run first?",
+    "choices": [
+      "Disk Cleanup only",
+      "Registry cleaner",
+      "Defragmenter",
+      "Windows Update troubleshooter"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Windows Update troubleshooter resets common update components.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A user cannot open any .exe files; they open in Notepad instead. What is broken?",
+    "choices": [
+      "Network settings",
+      "The CPU",
+      "The monitor",
+      "File association for executables"
+    ],
+    "correctIndex": 3,
+    "explanation": "Broken .exe association (often malware-related) must be restored in the registry/settings.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which tool repairs protected Windows system files?",
+    "choices": [
+      "sfc /scannow",
+      "ipconfig",
+      "msconfig",
+      "chkdsk"
+    ],
+    "correctIndex": 0,
+    "explanation": "System File Checker scans and repairs protected OS files.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A mobile app crashes after an OS update. Reasonable first steps?",
+    "choices": [
+      "Update/reinstall the app and restart the device",
+      "Jailbreak it",
+      "Remove the SIM",
+      "Replace the phone"
+    ],
+    "correctIndex": 0,
+    "explanation": "App/OS version mismatch is common; update the app, restart, then reinstall.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What does a 'profile failed to load' error at Windows logon usually indicate?",
+    "choices": [
+      "Full recycle bin",
+      "Expired password only",
+      "Bad monitor",
+      "Corrupt user profile"
+    ],
+    "correctIndex": 3,
+    "explanation": "The user profile hive is corrupt; use a temporary/admin profile to repair or recreate it.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Slow performance with disk at 100% in Task Manager on an HDD system often improves most by?",
+    "choices": [
+      "Adding a second monitor",
+      "Upgrading to an SSD",
+      "Changing wallpaper",
+      "Disabling Wi-Fi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Spinning disks bottleneck modern Windows; an SSD is the biggest upgrade.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Software Troubleshooting",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Before opening a PC case, what safety step protects components from static discharge?",
+    "choices": [
+      "Wear rubber gloves only",
+      "Use an ESD wrist strap and ground yourself",
+      "Work on carpet",
+      "Keep the PC plugged in and running"
+    ],
+    "correctIndex": 1,
+    "explanation": "ESD precautions (wrist strap, mat, grounding) protect sensitive components.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A technician finds illegal content on a customer's device during repair. What should they do?",
+    "choices": [
+      "Stop work and follow company policy / notify appropriate authorities",
+      "Copy it as evidence for themselves",
+      "Delete it quietly",
+      "Ignore it and finish faster"
+    ],
+    "correctIndex": 0,
+    "explanation": "Follow policy and legal obligations; do not delete or distribute the material.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Why document troubleshooting steps and outcomes?",
+    "choices": [
+      "To void warranties",
+      "To bill more hours",
+      "It is optional decoration",
+      "So others can see what was done and avoid repeating work"
+    ],
+    "correctIndex": 3,
+    "explanation": "Documentation supports handoffs, audits, and faster future repairs.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is the proper way to lift a heavy server?",
+    "choices": [
+      "Lift alone quickly",
+      "Drag it by cables",
+      "Bend knees, keep back straight, team-lift if needed",
+      "Bend at the waist and twist"
+    ],
+    "correctIndex": 2,
+    "explanation": "Use leg strength, keep the load close, and get help for heavy equipment.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A change to a production system should go through which process first?",
+    "choices": [
+      "Change management approval and a rollback plan",
+      "Ask a coworker verbally only",
+      "Just do it after hours",
+      "No process needed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Change management assesses risk, approval, scheduling, and rollback.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which backup approach copies only files changed since the last full or incremental backup and clears the archive bit?",
+    "choices": [
+      "Mirror",
+      "Incremental",
+      "Full",
+      "Differential"
+    ],
+    "correctIndex": 1,
+    "explanation": "Incremental backups copy changes since the last backup of any type and reset archive bits.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "What is the 3-2-1 backup rule?",
+    "choices": [
+      "Back up every 3 days to 2 drives",
+      "3 copies, 2 media types, 1 offsite",
+      "3 full backups weekly",
+      "3 passwords, 2 users, 1 admin"
+    ],
+    "correctIndex": 1,
+    "explanation": "Keep three copies on two different media with one copy offsite/offline.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "A customer is angry about a delayed repair. Best professional response?",
+    "choices": [
+      "Listen, empathize, explain status and next steps clearly",
+      "Argue that it is their fault",
+      "Promise an impossible deadline",
+      "Hang up"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stay calm, acknowledge frustration, and give clear factual updates.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Where should used toner cartridges and batteries go?",
+    "choices": [
+      "Regular trash",
+      "Burn them",
+      "Proper recycling / hazardous waste disposal per local rules",
+      "Bury them"
+    ],
+    "correctIndex": 2,
+    "explanation": "Batteries and toner require recycling or hazardous-waste handling.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Before making registry or system changes on a customer's PC, you should?",
+    "choices": [
+      "Proceed silently",
+      "Disable antivirus",
+      "Delete restore points",
+      "Back up data/settings and get customer consent"
+    ],
+    "correctIndex": 3,
+    "explanation": "Backups and informed consent protect the customer and you if something goes wrong.",
+    "level": "Junior",
+    "track": "A+ cert exam",
+    "subject": "Core 2: Operational Procedures",
+    "format": "multiple-choice",
+    "source": "bank"
+  }
+]

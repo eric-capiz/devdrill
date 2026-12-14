@@ -4,7 +4,7 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { isRedirectError } from "next/dist/client/components/redirect-error";
 import { z } from "zod";
-import { LEVELS, TRACKS } from "@/lib/catalog";
+import { LEVELS, SUBJECTS, TRACKS } from "@/lib/catalog";
 import { connectDB } from "@/lib/db";
 import { ladderFor, winningsFor } from "@/lib/ladder";
 import { getQuestionsForQuiz } from "@/lib/questions";
@@ -17,6 +17,7 @@ const startSchema = z.object({
   level: z.enum(LEVELS),
   track: z.enum(TRACKS),
   length: z.enum(["5", "10", "15", "20", "25", "Unlimited"]),
+  subject: z.string().optional(),
 });
 
 export type ActionResult = { ok: boolean; message?: string };
@@ -34,6 +35,7 @@ export async function startQuizAction(
     level: formData.get("level"),
     track: formData.get("track"),
     length: formData.get("length"),
+    subject: formData.get("subject") ?? undefined,
   });
 
   if (!parsed.success) {
@@ -41,6 +43,12 @@ export async function startQuizAction(
   }
 
   const { level, track, length: lengthRaw } = parsed.data;
+  const subject =
+    track === "A+ cert exam" &&
+    parsed.data.subject &&
+    (SUBJECTS["A+ cert exam"] as readonly string[]).includes(parsed.data.subject)
+      ? parsed.data.subject
+      : undefined;
 
   const mode = lengthRaw === "Unlimited" ? "unlimited" : "fixed";
   const length = lengthRaw === "Unlimited" ? null : Number(lengthRaw);
@@ -51,6 +59,7 @@ export async function startQuizAction(
       level,
       track,
       count,
+      subject,
     });
 
     if (!result.ok) {
@@ -62,7 +71,7 @@ export async function startQuizAction(
       userId: session.userId,
       level,
       track,
-      subject: "Mixed",
+      subject: subject ?? "Mixed",
       mode,
       length: mode === "fixed" ? length : null,
       questionIds: result.questions.map((q) => q._id),
@@ -135,6 +144,10 @@ export async function extendUnlimitedAction(
     level: attempt.level as (typeof LEVELS)[number],
     track: attempt.track as (typeof TRACKS)[number],
     count: 5,
+    subject:
+      attempt.track === "A+ cert exam" && attempt.subject !== "Mixed"
+        ? attempt.subject
+        : undefined,
     excludeIds: attempt.questionIds.map((id) => id.toString()),
   });
 

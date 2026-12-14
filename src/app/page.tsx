@@ -9,11 +9,18 @@ import { getSiteUrl, SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
 
 export const revalidate = 60;
 
+// The Hall of Fame shows the all-time best attempt, which may predate the
+// current tracks — an old record can carry a subject that already contains
+// its track ("Fullstack mix" under track "Fullstack"). Don't repeat it.
+function bestLabel(track: string, subject: string, level: string) {
+  return subject.toLowerCase().startsWith(track.toLowerCase())
+    ? `${subject} · ${level}`
+    : `${track} · ${subject} · ${level}`;
+}
+
 const TRACK_BLURBS: Record<string, string> = {
   Frontend: "Pixels, components, and the DOM under pressure.",
-  Backend: "APIs, databases, and servers that never sleep.",
-  Fullstack: "The whole stack. No place to hide.",
-  DevOps: "Pipelines, containers, and 3 AM incidents.",
+  "A+": "Hardware, networking, and everything CompTIA A+ throws at you.",
   "A+ cert exam": "CompTIA A+ Core 1 and Core 2, exam-style. No notes allowed.",
 };
 
@@ -65,7 +72,7 @@ export default async function HomePage() {
             CHOOSE YOUR CATEGORY
           </h2>
           <p className="mt-3 max-w-xl text-sm font-semibold text-[var(--muted)] sm:text-base">
-            Four seats at the table. Pick the one where you&apos;re dangerous —
+            Two seats at the table. Pick the one where you&apos;re dangerous —
             or the one where you need the reps.
           </p>
         </Reveal>
@@ -102,8 +109,8 @@ export default async function HomePage() {
           {[
             [
               "01",
-              "BEAT THE CLOCK",
-              "Every question gets 30 seconds. Let it hit zero and it counts as a miss. Fast fingers, faster brain.",
+              "TAKE YOUR TIME",
+              "No clock, no rush. Every question waits for your answer — think it through, then lock it in when you're ready.",
               "",
             ],
             [
@@ -201,7 +208,7 @@ export default async function HomePage() {
                   <FlipScore value={`${topFixed.scorePercent}%`} />
                 </p>
                 <p className="mt-2 text-sm font-bold leading-snug text-[var(--muted)]">
-                  {topFixed.track} · {topFixed.subject} · {topFixed.level}
+                  {bestLabel(topFixed.track, topFixed.subject, topFixed.level)}
                 </p>
               </>
             ) : (
@@ -231,7 +238,11 @@ export default async function HomePage() {
                   <span className="ml-2 text-xl text-[var(--muted)] sm:text-2xl">PTS</span>
                 </p>
                 <p className="mt-2 text-sm font-bold leading-snug text-[var(--muted)]">
-                  {topUnlimited.track} · {topUnlimited.subject} · {topUnlimited.level}
+                  {bestLabel(
+                    topUnlimited.track,
+                    topUnlimited.subject,
+                    topUnlimited.level,
+                  )}
                 </p>
               </>
             ) : (

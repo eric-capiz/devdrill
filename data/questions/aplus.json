@@ -9598,5 +9598,53 @@
     "subject": "Mobile Devices",
     "format": "multiple-choice",
     "source": "practice"
+  },
+  {
+    "prompt": "Which device connects multiple networks and routes traffic between them?",
+    "choices": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Modem"
+    ],
+    "correctIndex": 2,
+    "explanation": "A router forwards packets between different networks using IP addresses. A hub just repeats signals within one network segment.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which device connects multiple networks and routes traffic between them?",
+    "choices": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Modem"
+    ],
+    "correctIndex": 2,
+    "explanation": "A router forwards packets between different networks using IP addresses. A hub just repeats signals within one network segment.",
+    "level": "Mid",
+    "track": "A+",
+    "subject": "Networking",
+    "format": "multiple-choice",
+    "source": "bank"
+  },
+  {
+    "prompt": "Which device connects multiple networks and routes traffic between them?",
+    "choices": [
+      "Hub",
+      "Switch",
+      "Router",
+      "Modem"
+    ],
+    "correctIndex": 2,
+    "explanation": "A router forwards packets between different networks using IP addresses. A hub just repeats signals within one network segment.",
+    "level": "Senior",
+    "track": "A+",
+    "subject": "Networking",
+    "format": "multiple-choice",
+    "source": "bank"
   }
 ]

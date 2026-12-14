@@ -2,7 +2,7 @@
 
 import { useActionState, useState } from "react";
 import { motion } from "motion/react";
-import { LEVELS, QUIZ_LENGTHS, TRACKS, type Track } from "@/lib/catalog";
+import { LEVELS, QUIZ_LENGTHS, SUBJECTS, TRACKS, type Track } from "@/lib/catalog";
 import { startQuizAction, type ActionResult } from "@/app/actions/quiz";
 import { Buzzer } from "@/components/bits/Buzzer";
 
@@ -21,6 +21,7 @@ export function QuizSetupForm({
     initialLevel ?? "Junior",
   );
   const [track, setTrack] = useState<Track>(initialTrack ?? "Frontend");
+  const [subject, setSubject] = useState<string>(SUBJECTS["A+ cert exam"][0]);
   const [length, setLength] = useState<string>(initialLength ?? "5");
   const [state, formAction, pending] = useActionState(startQuizAction, initial);
 
@@ -67,6 +68,22 @@ export function QuizSetupForm({
           ))}
         </div>
       </fieldset>
+
+      {track === "A+ cert exam" ? (
+        <fieldset>
+          <legend className="font-display text-xl tracking-wide text-[var(--spot)] sm:text-2xl">
+            EXAM SUBJECT
+          </legend>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {SUBJECTS["A+ cert exam"].map((s) => (
+              <label key={s} className={`chip ${subject === s ? "chip-active" : ""}`}>
+                <input type="radio" name="subject" value={s} checked={subject === s} onChange={() => setSubject(s)} className="sr-only" />
+                {s}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      ) : null}
 
       <fieldset>
         <legend className="font-display text-xl tracking-wide text-[var(--spot)] sm:text-2xl">

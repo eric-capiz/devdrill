@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import mongoose from "mongoose";
 
 const LEVELS = ["Junior", "Mid", "Senior"];
-const TRACKS = ["Frontend", "A+"];
+const TRACKS = ["Frontend", "A+", "A+ cert exam"];
 const SUBJECTS = {
   Frontend: [
     "HTML",
@@ -34,9 +34,20 @@ const SUBJECTS = {
     "Software Troubleshooting",
     "Operational Procedures",
   ],
+  "A+ cert exam": [
+    "Core 1: Mobile Devices",
+    "Core 1: Networking",
+    "Core 1: Hardware",
+    "Core 1: Virtualization and Cloud Computing",
+    "Core 1: Hardware and Network Troubleshooting",
+    "Core 2: Operating Systems",
+    "Core 2: Security",
+    "Core 2: Software Troubleshooting",
+    "Core 2: Operational Procedures",
+  ],
 };
-const BANK_VERSION = 1;
-const BANK_FILES = ["frontend.json", "aplus.json"];
+const BANK_VERSION = 2;
+const BANK_FILES = ["frontend.json", "aplus.json", "aplus-cert.json"];
 
 const questionSchema = new mongoose.Schema(
   {

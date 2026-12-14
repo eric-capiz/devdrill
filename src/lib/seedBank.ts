@@ -7,7 +7,7 @@ import { LEVELS, SUBJECTS, TRACKS } from "@/lib/catalog";
 import { BankMeta } from "@/models/BankMeta";
 import { Question } from "@/models/Question";
 
-export const BANK_VERSION = 1;
+export const BANK_VERSION = 2;
 
 const bankEntrySchema = z
   .object({
@@ -49,7 +49,7 @@ export function bankKey(entry: {
     .digest("hex");
 }
 
-const BANK_FILES = ["frontend.json", "aplus.json"] as const;
+const BANK_FILES = ["frontend.json", "aplus.json", "aplus-cert.json"] as const;
 
 let seeded = false;
 const seededFiles = new Set<string>();
