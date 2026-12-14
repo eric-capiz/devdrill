@@ -229,8 +229,12 @@ export function QuizPlayer({
           else goNextAfterAnswer();
         }, 1500);
       } else {
-        setFailed(true);
-        window.setTimeout(() => gradeNow(), 2200);
+        // Wrong answers no longer end the run; keep going.
+        window.setTimeout(() => {
+          setRevealed(null);
+          if (mainIndex + 1 >= order.length) gradeNow();
+          else goNextAfterAnswer();
+        }, 1800);
       }
     });
   }
@@ -319,14 +323,12 @@ export function QuizPlayer({
         : extending
           ? "Loading more questions..."
           : `Question ${Math.max(answeredCount, mainIndex + (current ? 1 : 0))}`
-      : failed
-        ? "Game over"
-        : `Question ${Math.min(correctStreak + 1, order.length)} / ${order.length}`;
+      : `Question ${Math.min(mainIndex + 1, order.length)} / ${order.length}`;
 
   const progress =
     mode === "unlimited"
       ? 15 + ((answeredCount * 7) % 70)
-      : (correctStreak / order.length) * 100;
+      : (mainIndex / order.length) * 100;
 
   const lifelines: { kind: LifelineKind; label: string; hint: string }[] = [
     { kind: "fifty", label: "50:50", hint: "Knock out two wrong answers" },
@@ -379,8 +381,8 @@ export function QuizPlayer({
           >
             {ladder.map((value, i) => {
               const done = i < correctStreak;
-              const isCurrent = i === correctStreak && !failed;
-              const isFailed = failed && i === correctStreak;
+              const isCurrent = i === mainIndex;
+              const isFailed = false;
               const haven = isSafeHaven(ladder, i);
               return (
                 <div
@@ -420,9 +422,7 @@ export function QuizPlayer({
                   >
                     {revealed
                       ? `Correct! ${formatMoney(ladder[correctStreak - 1] ?? 0)}`
-                      : failed
-                        ? "Wrong — game over"
-                        : "Wrong!"}
+                      : "Wrong — keep going"}
                   </div>
                 ) : null}
 
@@ -584,8 +584,8 @@ export function QuizPlayer({
                   </p>
                 ) : (
                   <p className="mt-4 text-xs font-semibold leading-relaxed text-[var(--muted)]">
-                    A wrong answer ends the run — you keep your
-                    last safe haven.
+                    Wrong answers don't end the run. Winnings are based on
+                    your total correct answers and safe havens reached.
                   </p>
                 )}
               </motion.div>

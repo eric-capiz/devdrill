@@ -238,13 +238,8 @@ export async function gradeQuizAction(attemptId: string): Promise<ActionResult> 
     attempt.correctCount = correctCount;
     attempt.scorePercent = Math.round((correctCount / total) * 100);
     attempt.points = null;
-    // Winnings = highest safe haven in the leading run of correct answers.
-    let streak = 0;
-    for (const answer of attempt.answers) {
-      if (answer.isCorrect === true) streak++;
-      else break;
-    }
-    attempt.winnings = winningsFor(ladderFor(total), streak);
+    // Winnings = highest safe haven reached by total correct answers.
+    attempt.winnings = winningsFor(ladderFor(total), correctCount);
   } else {
     attempt.correctCount = correctCount;
     attempt.points = correctCount;
