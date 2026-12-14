@@ -7,7 +7,7 @@ import { LEVELS, SUBJECTS, TRACKS } from "@/lib/catalog";
 import { BankMeta } from "@/models/BankMeta";
 import { Question } from "@/models/Question";
 
-export const BANK_VERSION = 2;
+export const BANK_VERSION = 3;
 
 const bankEntrySchema = z
   .object({
