@@ -224,7 +224,7 @@ body {
 }
 
 .ladder {
-  display: flex;
+  /* display controlled by Tailwind (hidden md:flex) */
   flex-direction: column-reverse;
   gap: 0.35rem;
   border-radius: 1rem;

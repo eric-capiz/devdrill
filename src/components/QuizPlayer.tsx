@@ -348,7 +348,7 @@ export function QuizPlayer({
       <div className="mt-2 flex items-start gap-6">
         {mode === "fixed" ? (
           <aside
-            className="ladder sticky top-24 hidden w-48 shrink-0 md:block"
+            className="ladder sticky top-24 hidden w-48 shrink-0 md:flex"
             aria-label="Prize ladder"
           >
             {ladder.map((value, i) => {
@@ -402,7 +402,7 @@ export function QuizPlayer({
 
                 <RichPrompt
                   text={current.prompt}
-                  className="font-display text-xl leading-snug tracking-wide text-[var(--spot)] sm:text-3xl"
+                  className="font-display text-xl leading-snug tracking-wide text-[var(--spot)] [overflow-wrap:anywhere] sm:text-3xl"
                 />
 
                 {mode === "fixed" && revealed === null && !failed ? (
