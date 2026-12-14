@@ -41,12 +41,13 @@ export default async function QuizPage({
 
   const initialAnswers: Record<
     string,
-    { selectedIndex: number | null; skipped: boolean }
+    { selectedIndex: number | null; skipped: boolean; pbqAnswer?: string[] }
   > = {};
   for (const a of attempt.answers) {
     initialAnswers[a.questionId.toString()] = {
       selectedIndex: a.selectedIndex ?? null,
       skipped: !!a.skipped,
+      pbqAnswer: (a as any).pbqAnswer ?? [],
     };
   }
 
@@ -66,6 +67,9 @@ export default async function QuizPage({
             id: q!._id.toString(),
             prompt: q!.prompt,
             choices: q!.choices,
+            pbq: (q as any).format === "pbq" && (q as any).pbq
+              ? { slots: (q as any).pbq.slots.map((s: any) => ({ label: s.label, options: s.options })) }
+              : null,
           }))}
           initialAnswers={initialAnswers}
         />

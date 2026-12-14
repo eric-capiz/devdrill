@@ -23,6 +23,8 @@ type QuestionLean = {
   level: Level;
   track: string;
   subject: string;
+  format?: string;
+  pbq?: { slots: { label: string; options: string[]; correct: string }[] } | null;
 };
 
 export async function getQuestionsForQuiz(opts: {
@@ -55,7 +57,7 @@ export async function getQuestionsForQuiz(opts: {
     ).filter(
       (q) =>
         isUsableQuizPrompt(q.prompt ?? "") &&
-        choicesAreDistinct(q.choices ?? []),
+        (q.format === "pbq" ? !!q.pbq?.slots?.length : choicesAreDistinct(q.choices ?? [])),
     ),
   ) as QuestionLean[];
 
@@ -67,8 +69,16 @@ export async function getQuestionsForQuiz(opts: {
     };
   }
 
+  // Real A+ exams front-load a few PBQs; mirror that for A+ rounds.
+  let ordered = bank;
+  if (opts.track === "A+") {
+    const pbqs = bank.filter((q) => q.format === "pbq");
+    const mcqs = bank.filter((q) => q.format !== "pbq");
+    const pbqCount = Math.min(pbqs.length, opts.count >= 10 ? 3 : opts.count >= 5 ? 2 : 1);
+    ordered = [...pbqs.slice(0, pbqCount), ...mcqs, ...pbqs.slice(pbqCount)];
+  }
   return {
     ok: true as const,
-    questions: bank.slice(0, Math.min(opts.count, bank.length)),
+    questions: ordered.slice(0, Math.min(opts.count, ordered.length)),
   };
 }

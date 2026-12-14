@@ -134,6 +134,19 @@ export default async function ResultsPage({
                     {correct ? "Correct" : "Incorrect"}
                   </span>
                 </div>
+                {(q as any).format === "pbq" && (q as any).pbq ? (
+                  <ul className="mt-4 space-y-2 text-sm font-bold">
+                    {(q as any).pbq.slots.map((slot: any, i: number) => {
+                      const yours = ((answer as any).pbqAnswer ?? [])[i];
+                      const okSlot = yours === slot.correct;
+                      return (
+                        <li key={i} className={`rounded-xl border px-3 py-2.5 leading-snug ${okSlot ? "border-[var(--ok)]/50 bg-[var(--ok)]/10" : "border-[var(--bad)]/50 bg-[var(--bad)]/10"}`}>
+                          {slot.label}: {slot.correct} ✓{!okSlot && yours ? ` (yours: ${yours})` : ""}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                ) : (
                 <ul className="mt-4 space-y-2 text-sm font-bold">
                   {q.choices.map((choice, i) => {
                     const isCorrectChoice = i === q.correctIndex;
@@ -156,6 +169,7 @@ export default async function ResultsPage({
                     );
                   })}
                 </ul>
+                )}
                 <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">
                   {q.explanation}
                 </p>

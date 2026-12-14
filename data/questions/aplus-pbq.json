@@ -1,0 +1,713 @@
+[
+  {
+    "prompt": "PBQ: Match each service to its default port.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "SSH 22, DNS 53, HTTPS 443, RDP 3389, SMB 445.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Networking",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Secure Shell (SSH)",
+          "options": [
+            "22 (SSH)",
+            "53 (DNS)",
+            "80 (HTTP)",
+            "443 (HTTPS)",
+            "3389 (RDP)",
+            "445 (SMB)"
+          ],
+          "correct": "22 (SSH)"
+        },
+        {
+          "label": "Domain Name System (DNS)",
+          "options": [
+            "22 (SSH)",
+            "53 (DNS)",
+            "80 (HTTP)",
+            "443 (HTTPS)",
+            "3389 (RDP)",
+            "445 (SMB)"
+          ],
+          "correct": "53 (DNS)"
+        },
+        {
+          "label": "HTTPS",
+          "options": [
+            "22 (SSH)",
+            "53 (DNS)",
+            "80 (HTTP)",
+            "443 (HTTPS)",
+            "3389 (RDP)",
+            "445 (SMB)"
+          ],
+          "correct": "443 (HTTPS)"
+        },
+        {
+          "label": "Remote Desktop Protocol (RDP)",
+          "options": [
+            "22 (SSH)",
+            "53 (DNS)",
+            "80 (HTTP)",
+            "443 (HTTPS)",
+            "3389 (RDP)",
+            "445 (SMB)"
+          ],
+          "correct": "3389 (RDP)"
+        },
+        {
+          "label": "SMB file sharing",
+          "options": [
+            "22 (SSH)",
+            "53 (DNS)",
+            "80 (HTTP)",
+            "443 (HTTPS)",
+            "3389 (RDP)",
+            "445 (SMB)"
+          ],
+          "correct": "445 (SMB)"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: A workstation shows IP address 169.254.14.7 and cannot reach the network. Select the diagnosis and the correct first actions.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "169.254.x.x is APIPA, assigned when DHCP fails. Check link/DHCP, then renew the lease.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Address type",
+          "options": [
+            "APIPA link-local address",
+            "Public static address",
+            "Loopback address",
+            "Multicast address"
+          ],
+          "correct": "APIPA link-local address"
+        },
+        {
+          "label": "Most likely cause",
+          "options": [
+            "DHCP server unreachable",
+            "DNS record missing",
+            "Expired TLS certificate",
+            "Full hard drive"
+          ],
+          "correct": "DHCP server unreachable"
+        },
+        {
+          "label": "First check",
+          "options": [
+            "Cable/link and DHCP service",
+            "Replace the monitor",
+            "Reinstall the OS",
+            "Change the hostname"
+          ],
+          "correct": "Cable/link and DHCP service"
+        },
+        {
+          "label": "Command to request a new lease",
+          "options": [
+            "ipconfig /renew",
+            "ping -t",
+            "chkdsk /f",
+            "sfc /scannow"
+          ],
+          "correct": "ipconfig /renew"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Put the malware removal steps in the correct order (select the step for each position).",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "CompTIA order: investigate, quarantine, disable System Restore, remediate, schedule scans/updates, re-enable System Restore, educate.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 2: Security",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Step 1",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Investigate and verify symptoms"
+        },
+        {
+          "label": "Step 2",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Quarantine the infected system"
+        },
+        {
+          "label": "Step 3",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Disable System Restore"
+        },
+        {
+          "label": "Step 4",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Remediate the infected system"
+        },
+        {
+          "label": "Step 5",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Schedule scans and updates"
+        },
+        {
+          "label": "Step 6",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Re-enable System Restore and create a restore point"
+        },
+        {
+          "label": "Step 7",
+          "options": [
+            "Investigate and verify symptoms",
+            "Quarantine the infected system",
+            "Disable System Restore",
+            "Remediate the infected system",
+            "Schedule scans and updates",
+            "Re-enable System Restore and create a restore point",
+            "Educate the end user"
+          ],
+          "correct": "Educate the end user"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Match each RAID level to its description.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "RAID 0 stripe, 1 mirror, 5 stripe+parity (min 3 drives), 10 stripe of mirrors (min 4).",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Hardware",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "RAID 0",
+          "options": [
+            "Striping, no redundancy",
+            "Mirroring",
+            "Striping with parity",
+            "Striping of mirrors"
+          ],
+          "correct": "Striping, no redundancy"
+        },
+        {
+          "label": "RAID 1",
+          "options": [
+            "Striping, no redundancy",
+            "Mirroring",
+            "Striping with parity",
+            "Striping of mirrors"
+          ],
+          "correct": "Mirroring"
+        },
+        {
+          "label": "RAID 5",
+          "options": [
+            "Striping, no redundancy",
+            "Mirroring",
+            "Striping with parity",
+            "Striping of mirrors"
+          ],
+          "correct": "Striping with parity"
+        },
+        {
+          "label": "RAID 10",
+          "options": [
+            "Striping, no redundancy",
+            "Mirroring",
+            "Striping with parity",
+            "Striping of mirrors"
+          ],
+          "correct": "Striping of mirrors"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Configure a secure SOHO wireless network. Select the best setting for each item.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "WPA3, change default admin credentials, patch firmware, isolate guests.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Networking",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Encryption",
+          "options": [
+            "WPA3",
+            "WEP",
+            "WPA (TKIP)",
+            "Open network"
+          ],
+          "correct": "WPA3"
+        },
+        {
+          "label": "Admin password",
+          "options": [
+            "Change from default, strong passphrase",
+            "Keep factory default",
+            "Use the SSID as password",
+            "Disable admin login"
+          ],
+          "correct": "Change from default, strong passphrase"
+        },
+        {
+          "label": "Firmware",
+          "options": [
+            "Update to latest version",
+            "Never update",
+            "Downgrade to factory",
+            "Disable updates"
+          ],
+          "correct": "Update to latest version"
+        },
+        {
+          "label": "Guest access",
+          "options": [
+            "Separate guest SSID isolated from LAN",
+            "Same SSID and password as staff",
+            "Open guest network on LAN",
+            "Share admin credentials"
+          ],
+          "correct": "Separate guest SSID isolated from LAN"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Match each Windows tool/command to its purpose.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "ipconfig shows config, sfc repairs system files, chkdsk fixes disk file system, flushdns clears DNS cache.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 2: Operating Systems",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "ipconfig /all",
+          "options": [
+            "Show full IP configuration",
+            "Repair system files",
+            "Check disk errors",
+            "View event logs"
+          ],
+          "correct": "Show full IP configuration"
+        },
+        {
+          "label": "sfc /scannow",
+          "options": [
+            "Show full IP configuration",
+            "Repair protected system files",
+            "Partition a drive",
+            "Flush DNS cache"
+          ],
+          "correct": "Repair protected system files"
+        },
+        {
+          "label": "chkdsk /f",
+          "options": [
+            "Show full IP configuration",
+            "Repair protected system files",
+            "Fix file system errors on disk",
+            "Show running processes"
+          ],
+          "correct": "Fix file system errors on disk"
+        },
+        {
+          "label": "ipconfig /flushdns",
+          "options": [
+            "Clear cached DNS entries",
+            "Repair protected system files",
+            "Fix file system errors on disk",
+            "Release DHCP lease"
+          ],
+          "correct": "Clear cached DNS entries"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: A laser printer produces pages with repeating marks at regular intervals. Select the diagnosis path.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "Evenly repeating defects point to the imaging drum; spacing matches drum rotation.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Most likely component",
+          "options": [
+            "Damaged imaging drum",
+            "Empty paper tray",
+            "Wrong IP address",
+            "Loose USB cable"
+          ],
+          "correct": "Damaged imaging drum"
+        },
+        {
+          "label": "Why marks repeat evenly",
+          "options": [
+            "Drum circumference rotation",
+            "Paper size setting",
+            "Driver language",
+            "Network latency"
+          ],
+          "correct": "Drum circumference rotation"
+        },
+        {
+          "label": "Correct action",
+          "options": [
+            "Replace drum/toner cartridge per vendor guidance",
+            "Add more RAM",
+            "Change SSID",
+            "Reinstall Windows"
+          ],
+          "correct": "Replace drum/toner cartridge per vendor guidance"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Match each cable/connector to its typical use.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "RJ45 Ethernet, HDMI AV, SATA storage, USB-C multi-function.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Hardware",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "RJ45",
+          "options": [
+            "Ethernet networking",
+            "Video output",
+            "Audio input",
+            "Power delivery only"
+          ],
+          "correct": "Ethernet networking"
+        },
+        {
+          "label": "HDMI",
+          "options": [
+            "Ethernet networking",
+            "Audio/video to display",
+            "Storage data",
+            "Serial console"
+          ],
+          "correct": "Audio/video to display"
+        },
+        {
+          "label": "SATA",
+          "options": [
+            "Internal storage drive data",
+            "Ethernet networking",
+            "Audio/video to display",
+            "Wireless antenna"
+          ],
+          "correct": "Internal storage drive data"
+        },
+        {
+          "label": "USB-C",
+          "options": [
+            "Data, video, and power over one connector",
+            "Ethernet only",
+            "Storage only",
+            "Analog audio only"
+          ],
+          "correct": "Data, video, and power over one connector"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: An employee leaves the company. Select the correct offboarding actions.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "Disable, revoke, recover devices, document.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 2: Operational Procedures",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Accounts",
+          "options": [
+            "Disable accounts immediately",
+            "Leave accounts active 30 days",
+            "Share password with team",
+            "Delete backups"
+          ],
+          "correct": "Disable accounts immediately"
+        },
+        {
+          "label": "Access tokens/sessions",
+          "options": [
+            "Revoke sessions and tokens",
+            "Leave sessions signed in",
+            "Email the password",
+            "Keep MFA enrolled"
+          ],
+          "correct": "Revoke sessions and tokens"
+        },
+        {
+          "label": "Company devices",
+          "options": [
+            "Recover and wipe/return per policy",
+            "Let employee keep data",
+            "Sell the device",
+            "Ignore inventory"
+          ],
+          "correct": "Recover and wipe/return per policy"
+        },
+        {
+          "label": "Documentation",
+          "options": [
+            "Record actions in ticket/asset system",
+            "No record needed",
+            "Delete the ticket",
+            "Tell coworkers the password"
+          ],
+          "correct": "Record actions in ticket/asset system"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Match each backup type to what it copies.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "Full = all; incremental = since last any backup; differential = since last full.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 2: Operational Procedures",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Full",
+          "options": [
+            "Everything selected",
+            "Changes since last full",
+            "Changes since last backup of any type",
+            "Only deleted files"
+          ],
+          "correct": "Everything selected"
+        },
+        {
+          "label": "Incremental",
+          "options": [
+            "Everything selected",
+            "Changes since last full",
+            "Changes since last backup of any type",
+            "Only system files"
+          ],
+          "correct": "Changes since last backup of any type"
+        },
+        {
+          "label": "Differential",
+          "options": [
+            "Everything selected",
+            "Changes since last full backup",
+            "Changes since last backup of any type",
+            "Only registry"
+          ],
+          "correct": "Changes since last full backup"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: A PC fails POST with beeps and no display after a RAM upgrade. Select the best troubleshooting sequence choices.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "Reseat, verify compatibility, isolate sticks, replace faulty module.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 1: Hardware and Network Troubleshooting",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "First check",
+          "options": [
+            "RAM seated correctly in slots",
+            "Replace motherboard",
+            "Reinstall Windows",
+            "Change DNS"
+          ],
+          "correct": "RAM seated correctly in slots"
+        },
+        {
+          "label": "Compatibility check",
+          "options": [
+            "RAM type/speed supported by motherboard",
+            "Monitor refresh rate",
+            "Printer driver",
+            "Wi-Fi channel"
+          ],
+          "correct": "RAM type/speed supported by motherboard"
+        },
+        {
+          "label": "Isolation step",
+          "options": [
+            "Test one stick at a time",
+            "Add more sticks",
+            "Overclock CPU",
+            "Disable firewall"
+          ],
+          "correct": "Test one stick at a time"
+        },
+        {
+          "label": "If one stick fails alone",
+          "options": [
+            "Replace faulty RAM module",
+            "Replace power supply first",
+            "Format drive",
+            "Update browser"
+          ],
+          "correct": "Replace faulty RAM module"
+        }
+      ]
+    }
+  },
+  {
+    "prompt": "PBQ: Match each security concept to its example.",
+    "choices": [],
+    "correctIndex": 0,
+    "explanation": "Phishing, shoulder surfing, BEC, and least privilege as described.",
+    "level": "Junior",
+    "track": "A+",
+    "subject": "Core 2: Security",
+    "format": "pbq",
+    "source": "bank",
+    "pbq": {
+      "slots": [
+        {
+          "label": "Phishing",
+          "options": [
+            "Email impersonating IT asking for password",
+            "Tailgating through a door",
+            "Looking over a shoulder",
+            "Dumpster diving"
+          ],
+          "correct": "Email impersonating IT asking for password"
+        },
+        {
+          "label": "Shoulder surfing",
+          "options": [
+            "Email impersonating IT asking for password",
+            "Tailgating through a door",
+            "Watching someone type a PIN",
+            "Sending fake invoices"
+          ],
+          "correct": "Watching someone type a PIN"
+        },
+        {
+          "label": "Business email compromise",
+          "options": [
+            "CEO impersonation pressuring a wire transfer",
+            "Watching someone type a PIN",
+            "Following through a secure door",
+            "Guessing passwords online"
+          ],
+          "correct": "CEO impersonation pressuring a wire transfer"
+        },
+        {
+          "label": "Least privilege",
+          "options": [
+            "Users get only access needed for their job",
+            "Everyone is local admin",
+            "Shared admin account",
+            "No passwords required"
+          ],
+          "correct": "Users get only access needed for their job"
+        }
+      ]
+    }
+  }
+]

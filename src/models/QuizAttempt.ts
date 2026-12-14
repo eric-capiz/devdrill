@@ -6,6 +6,7 @@ const answerSchema = new Schema(
     selectedIndex: { type: Number, min: 0, max: 3, default: null },
     skipped: { type: Boolean, default: false },
     isCorrect: { type: Boolean, default: null },
+    pbqAnswer: { type: [String], default: [] },
   },
   { _id: false },
 );

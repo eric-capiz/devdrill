@@ -23,6 +23,7 @@ export type QuizQuestionView = {
   id: string;
   prompt: string;
   choices: string[];
+  pbq?: { slots: { label: string; options: string[] }[] } | null;
 };
 
 type Props = {
@@ -37,7 +38,7 @@ type Props = {
   questions: QuizQuestionView[];
   initialAnswers: Record<
     string,
-    { selectedIndex: number | null; skipped: boolean }
+    { selectedIndex: number | null; skipped: boolean; pbqAnswer?: string[] }
   >;
 };
 
@@ -56,6 +57,9 @@ export function QuizPlayer({
     [mode, order.length],
   );
   const [answers, setAnswers] = useState(initialAnswers);
+  const [pbqAnswers, setPbqAnswers] = useState<Record<string, string[]>>(() =>
+    Object.fromEntries(Object.entries(initialAnswers).map(([k, v]) => [k, v.pbqAnswer ?? []])),
+  );
   const [skipQueue, setSkipQueue] = useState<string[]>([]);
   const [phase, setPhase] = useState<"main" | "skips">("main");
   const [mainIndex, setMainIndex] = useState(0);
@@ -159,6 +163,27 @@ export function QuizPlayer({
     persist(current.id, index, false);
   }
 
+  function onPbqChange(slotIndex: number, value: string) {
+    if (!current?.pbq || revealed !== null || failed) return;
+    const next = [...(pbqAnswers[current.id] ?? [])];
+    next[slotIndex] = value;
+    setPbqAnswers((prev) => ({ ...prev, [current.id]: next }));
+    const complete = current.pbq.slots.every((_, i) => !!next[i]);
+    setAnswers((prev) => ({
+      ...prev,
+      [current.id]: { selectedIndex: complete ? 0 : null, skipped: false, pbqAnswer: next },
+    }));
+    startTransition(async () => {
+      await saveAnswerAction({
+        attemptId,
+        questionId: current.id,
+        selectedIndex: complete ? 0 : null,
+        skipped: false,
+        pbqAnswer: next,
+      });
+    });
+  }
+
   function onSkip() {
     if (!current) return;
     setAnswers((prev) => ({
@@ -187,6 +212,7 @@ export function QuizPlayer({
         questionId,
         selectedIndex,
         skipped: false,
+        pbqAnswer: pbqAnswers[questionId] ?? [],
       });
       const res = await revealAnswerAction({ attemptId, questionId });
       if (!res.ok) {
@@ -405,7 +431,7 @@ export function QuizPlayer({
                   className="font-display text-xl leading-snug tracking-wide text-[var(--spot)] [overflow-wrap:anywhere] sm:text-3xl"
                 />
 
-                {mode === "fixed" && revealed === null && !failed ? (
+                {mode === "fixed" && revealed === null && !failed && !current.pbq ? (
                   <div className="mt-5 flex flex-wrap gap-2 sm:mt-6">
                     {lifelines.map(({ kind, label, hint }) => {
                       const used = usedLifelines.includes(kind);
@@ -461,6 +487,27 @@ export function QuizPlayer({
                   </div>
                 ) : null}
 
+                {current.pbq ? (
+                  <div className="mt-5 space-y-3 sm:mt-6">
+                    <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[var(--lime)]">Performance-based question</p>
+                    {current.pbq.slots.map((slot, i) => (
+                      <label key={i} className="block">
+                        <span className="mb-1 block text-sm font-extrabold text-[var(--spot)]">{slot.label}</span>
+                        <select
+                          className="field"
+                          value={(pbqAnswers[current.id] ?? [])[i] ?? ""}
+                          disabled={revealed !== null || failed}
+                          onChange={(e) => onPbqChange(i, e.target.value)}
+                        >
+                          <option value="">Select…</option>
+                          {slot.options.map((o) => (
+                            <option key={o} value={o}>{o}</option>
+                          ))}
+                        </select>
+                      </label>
+                    ))}
+                  </div>
+                ) : (
                 <ul className="mt-5 space-y-2.5 sm:mt-6 sm:space-y-3">
                   {current.choices.map((choice, index) => {
                     if (eliminated.includes(index)) return null;
@@ -487,6 +534,7 @@ export function QuizPlayer({
                     );
                   })}
                 </ul>
+                )}
 
                 <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">
                   {mode === "fixed" ? (

@@ -101,6 +101,7 @@ export async function saveAnswerAction(input: {
   questionId: string;
   selectedIndex: number | null;
   skipped: boolean;
+  pbqAnswer?: string[];
 }): Promise<ActionResult> {
   const session = await requireSession().catch(() => null);
   if (!session) return { ok: false, message: "Unauthorized" };
@@ -121,6 +122,7 @@ export async function saveAnswerAction(input: {
 
   answer.selectedIndex = input.skipped ? null : input.selectedIndex;
   answer.skipped = input.skipped;
+  if (input.pbqAnswer) answer.pbqAnswer = input.pbqAnswer;
   await attempt.save();
   return { ok: true };
 }
@@ -179,6 +181,14 @@ export async function extendUnlimitedAction(
   return { ok: true };
 }
 
+function isAnswerCorrect(q: any, answer: any): boolean {
+  if (q.format === "pbq" && q.pbq?.slots) {
+    const given: string[] = answer.pbqAnswer ?? [];
+    return q.pbq.slots.every((slot: any, i: number) => given[i] === slot.correct);
+  }
+  return answer.selectedIndex === q.correctIndex;
+}
+
 export async function gradeQuizAction(attemptId: string): Promise<ActionResult> {
   const session = await requireSession().catch(() => null);
   if (!session) return { ok: false, message: "Unauthorized" };
@@ -210,14 +220,14 @@ export async function gradeQuizAction(attemptId: string): Promise<ActionResult> 
         continue;
       }
       scored += 1;
-      const ok = answer.selectedIndex === q.correctIndex;
+      const ok = isAnswerCorrect(q, answer);
       answer.isCorrect = ok;
       if (ok) correctCount += 1;
     } else {
       scored = attempt.length ?? attempt.questionIds.length;
       const answered =
         answer.selectedIndex !== null && !answer.skipped;
-      const ok = answered && answer.selectedIndex === q.correctIndex;
+      const ok = answered && isAnswerCorrect(q, answer);
       answer.isCorrect = !!ok;
       if (ok) correctCount += 1;
     }
@@ -356,7 +366,7 @@ export async function revealAnswerAction(input: {
   const q = await Question.findById(input.questionId).lean();
   if (!q) return { ok: false, message: "Question not found" };
 
-  return { ok: true, isCorrect: answer.selectedIndex === q.correctIndex };
+  return { ok: true, isCorrect: isAnswerCorrect(q, answer) };
 }
 
 export async function audienceAction(input: {

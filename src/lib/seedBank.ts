@@ -7,12 +7,12 @@ import { LEVELS, SUBJECTS, TRACKS } from "@/lib/catalog";
 import { BankMeta } from "@/models/BankMeta";
 import { Question } from "@/models/Question";
 
-export const BANK_VERSION = 5;
+export const BANK_VERSION = 6;
 
 const bankEntrySchema = z
   .object({
     prompt: z.string().min(1),
-    choices: z.array(z.string().min(1)).length(4),
+    choices: z.array(z.string().min(1)).max(4).default([]),
     correctIndex: z.number().int().min(0).max(3),
     explanation: z.string().min(1),
     level: z.enum(LEVELS),
@@ -20,6 +20,7 @@ const bankEntrySchema = z
     subject: z.string().min(1),
     format: z.string().default("multiple-choice"),
     source: z.string().default("bank"),
+    pbq: z.object({ slots: z.array(z.object({ label: z.string(), options: z.array(z.string()).min(2), correct: z.string() })).min(2) }).optional(),
   })
   .superRefine((entry, ctx) => {
     if (new Set(entry.choices).size !== entry.choices.length) {
@@ -49,7 +50,7 @@ export function bankKey(entry: {
     .digest("hex");
 }
 
-const BANK_FILES = ["frontend.json", "aplus-cert.json"] as const;
+const BANK_FILES = ["frontend.json", "aplus-cert.json", "aplus-pbq.json"] as const;
 
 let seeded = false;
 const seededFiles = new Set<string>();

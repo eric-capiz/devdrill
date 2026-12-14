@@ -8,8 +8,8 @@ const questionSchema = new Schema(
       type: [String],
       required: true,
       validate: {
-        validator: (v: string[]) => v.length === 4,
-        message: "Questions must have exactly 4 choices",
+        validator: (v: string[]) => v.length === 4 || v.length === 0,
+        message: "Questions must have 4 choices (or 0 for PBQ)",
       },
     },
     correctIndex: { type: Number, required: true, min: 0, max: 3 },
@@ -26,6 +26,7 @@ const questionSchema = new Schema(
     },
     subject: { type: String, required: true, index: true },
     format: { type: String, default: "multiple-choice" },
+    pbq: { type: Schema.Types.Mixed, default: null },
     source: { type: String, default: "bank" },
     origin: { type: String },
     key: { type: String, unique: true, sparse: true },
