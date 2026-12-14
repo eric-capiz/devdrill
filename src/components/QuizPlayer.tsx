@@ -585,7 +585,7 @@ export function QuizPlayer({
                 ) : (
                   <p className="mt-4 text-xs font-semibold leading-relaxed text-[var(--muted)]">
                     Wrong answers don't end the run. Winnings are based on
-                    your total correct answers and safe havens reached.
+                    your total correct answers.
                   </p>
                 )}
               </motion.div>
