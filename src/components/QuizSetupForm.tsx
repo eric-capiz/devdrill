@@ -31,6 +31,8 @@ export function QuizSetupForm({
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
     >
+      {track === "A+" ? <input type="hidden" name="level" value="Junior" /> : null}
+      {track !== "A+" ? (
       <fieldset>
         <legend className="font-display text-xl tracking-wide text-[var(--spot)] sm:text-2xl">
           LEVEL
@@ -44,6 +46,7 @@ export function QuizSetupForm({
           ))}
         </div>
       </fieldset>
+      ) : null}
 
       <fieldset>
         <legend className="font-display text-xl tracking-wide text-[var(--spot)] sm:text-2xl">
