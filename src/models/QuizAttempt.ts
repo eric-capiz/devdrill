@@ -26,7 +26,7 @@ const quizAttemptSchema = new Schema(
     track: {
       type: String,
       required: true,
-      enum: ["Frontend", "A+"],
+      enum: ["Frontend", "Backend", "Fullstack", "DevOps", "A+ cert exam"],
     },
     subject: { type: String, required: true },
     mode: { type: String, required: true, enum: ["fixed", "unlimited"] },

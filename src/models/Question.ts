@@ -22,13 +22,14 @@ const questionSchema = new Schema(
     track: {
       type: String,
       required: true,
-      enum: ["Frontend", "A+"],
+      enum: ["Frontend", "Backend", "Fullstack", "DevOps", "A+ cert exam"],
     },
     subject: { type: String, required: true, index: true },
-    format: { type: String, default: "multiple-choice" },
-    source: { type: String, default: "bank" },
-    origin: { type: String },
-    key: { type: String, unique: true, sparse: true },
+    metadata: {
+      model: String,
+      generatedAt: Date,
+      tokenEstimate: Number,
+    },
   },
   { timestamps: true },
 );
